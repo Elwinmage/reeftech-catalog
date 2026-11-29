@@ -10,6 +10,12 @@
   "maintenance": [
     {
       "task": "pool_filter_backwash"
+    },
+    {
+      "task": "pool_sand_replace"
+    },
+    {
+      "task": "pool_glass_replace"
     }
   ]
 }

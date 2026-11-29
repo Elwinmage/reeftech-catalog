@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Replace salt chlorinator cell",
+    "fr": "Remplacer la cellule de l'électrolyseur"
+  },
+  "description": {
+    "en": "Replace the cell, whose plates wear out.",
+    "fr": "Remplacer la cellule, dont les plaques s'usent."
+  },
+  "icon": "mdi:battery-sync",
+  "schedule": {
+    "type": "interval",
+    "unit": "years",
+    "every": {
+      "default": 5,
+      "min": 2,
+      "max": 10
+    }
+  }
+}

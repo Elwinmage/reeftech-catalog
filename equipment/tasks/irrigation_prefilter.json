@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Irrigation: clean the pre-filter",
+    "fr": "Arrosage : nettoyer le pré-filtre"
+  },
+  "description": {
+    "en": "Clean the pre-filter of the irrigation circuit.",
+    "fr": "Nettoyer le préfiltre du circuit d'arrosage."
+  },
+  "icon": "mdi:sprinkler",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

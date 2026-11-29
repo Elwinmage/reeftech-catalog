@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Calibrate pH probe",
+    "fr": "Étalonner la sonde pH"
+  },
+  "description": {
+    "en": "Calibrate the pH probe with its buffer solutions.",
+    "fr": "Étalonner la sonde pH avec ses solutions tampons."
+  },
+  "icon": "mdi:tune-variant",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 3,
+      "min": 1,
+      "max": 6
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Dishwasher: clean the filter",
+    "fr": "Lave-vaisselle : nettoyer le filtre"
+  },
+  "description": {
+    "en": "Take the filter out and rinse it.",
+    "fr": "Sortir le filtre et le rincer."
+  },
+  "icon": "mdi:dishwasher",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

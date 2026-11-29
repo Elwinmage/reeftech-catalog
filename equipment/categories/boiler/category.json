@@ -10,6 +10,15 @@
   "maintenance": [
     {
       "task": "boiler_service"
+    },
+    {
+      "task": "chimney_sweep"
+    },
+    {
+      "task": "heating_pressure_check"
+    },
+    {
+      "task": "expansion_vessel_check"
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Washing machine: clean drain filter, run a maintenance cycle",
+    "fr": "Lave-linge : nettoyer le filtre de vidange, cycle d'entretien"
+  },
+  "description": {
+    "en": "Clean the drain filter and run an empty maintenance cycle.",
+    "fr": "Nettoyer le filtre de vidange et lancer un cycle d'entretien à vide."
+  },
+  "icon": "mdi:washing-machine",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 3,
+      "min": 1,
+      "max": 6
+    }
+  }
+}

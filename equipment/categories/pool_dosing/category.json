@@ -1,0 +1,36 @@
+{
+  "name": {
+    "en": "Pool water treatment",
+    "fr": "Traitement de l'eau de piscine"
+  },
+  "scopes": [
+    "pool"
+  ],
+  "icon": "mdi:test-tube",
+  "maintenance": [
+    {
+      "task": "pool_ph_clean"
+    },
+    {
+      "task": "pool_ph_calibrate"
+    },
+    {
+      "task": "pool_orp_clean"
+    },
+    {
+      "task": "pool_orp_calibrate"
+    },
+    {
+      "task": "pool_ec_clean"
+    },
+    {
+      "task": "pool_ec_calibrate"
+    },
+    {
+      "task": "pool_dosing_strainer_replace"
+    },
+    {
+      "task": "pool_dosing_tube_replace"
+    }
+  ]
+}

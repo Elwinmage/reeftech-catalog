@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Drain the heat exchanger before winter",
+    "fr": "Vidanger l'échangeur avant l'hiver"
+  },
+  "description": {
+    "en": "Drain the heat exchanger before the first frost.",
+    "fr": "Vidanger l'échangeur avant les premières gelées."
+  },
+  "icon": "mdi:water-off",
+  "schedule": {
+    "type": "seasonal",
+    "month": 10,
+    "day": 15,
+    "window_days": 30
+  }
+}

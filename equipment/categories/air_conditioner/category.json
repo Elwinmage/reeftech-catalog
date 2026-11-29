@@ -1,0 +1,33 @@
+{
+  "name": {
+    "en": "Air conditioner",
+    "fr": "Climatisation"
+  },
+  "scopes": [
+    "home"
+  ],
+  "icon": "mdi:air-conditioner",
+  "maintenance": [
+    {
+      "task": "ac_filters_clean"
+    },
+    {
+      "task": "ac_exchanger_clean"
+    },
+    {
+      "task": "ac_outdoor_clean"
+    },
+    {
+      "task": "ac_condensate_check"
+    },
+    {
+      "task": "ac_remote_batteries"
+    },
+    {
+      "task": "hvac_pro_service"
+    },
+    {
+      "task": "hvac_leak_check"
+    }
+  ]
+}

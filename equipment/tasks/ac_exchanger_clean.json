@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Clean and disinfect indoor coils",
+    "fr": "Nettoyer et désinfecter les échangeurs intérieurs"
+  },
+  "description": {
+    "en": "Clean and disinfect the coils of the indoor units.",
+    "fr": "Nettoyer et désinfecter les échangeurs des unités intérieures."
+  },
+  "icon": "mdi:spray",
+  "schedule": {
+    "type": "seasonal",
+    "month": 5,
+    "day": 1,
+    "window_days": 30
+  }
+}

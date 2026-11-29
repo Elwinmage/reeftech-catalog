@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Fridge: replace water filter",
+    "fr": "Réfrigérateur : remplacer le filtre à eau"
+  },
+  "description": {
+    "en": "Replace the water filter of the fridge.",
+    "fr": "Remplacer le filtre à eau du réfrigérateur."
+  },
+  "icon": "mdi:fridge",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 6,
+      "min": 3,
+      "max": 12
+    }
+  }
+}

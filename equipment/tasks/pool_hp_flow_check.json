@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Check flow rate and bypass setting",
+    "fr": "Contrôler le débit et le réglage du by-pass"
+  },
+  "description": {
+    "en": "Check the flow rate and the setting of the bypass.",
+    "fr": "Contrôler le débit et le réglage du by-pass."
+  },
+  "icon": "mdi:valve",
+  "schedule": {
+    "type": "seasonal",
+    "month": 4,
+    "day": 1,
+    "window_days": 30
+  }
+}

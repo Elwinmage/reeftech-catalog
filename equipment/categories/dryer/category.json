@@ -1,0 +1,15 @@
+{
+  "name": {
+    "en": "Tumble dryer",
+    "fr": "Sèche-linge"
+  },
+  "scopes": [
+    "home"
+  ],
+  "icon": "mdi:tumble-dryer",
+  "maintenance": [
+    {
+      "task": "dryer_condenser"
+    }
+  ]
+}

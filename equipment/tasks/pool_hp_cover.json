@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Fit the winter cover",
+    "fr": "Mettre la housse d'hivernage"
+  },
+  "description": {
+    "en": "Fit the winter cover on the unit.",
+    "fr": "Mettre la housse d'hivernage sur l'appareil."
+  },
+  "icon": "mdi:umbrella-outline",
+  "schedule": {
+    "type": "seasonal",
+    "month": 10,
+    "day": 15,
+    "window_days": 30
+  }
+}

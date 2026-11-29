@@ -1,0 +1,15 @@
+{
+  "name": {
+    "en": "Dishwasher",
+    "fr": "Lave-vaisselle"
+  },
+  "scopes": [
+    "home"
+  ],
+  "icon": "mdi:dishwasher",
+  "maintenance": [
+    {
+      "task": "dishwasher_filter"
+    }
+  ]
+}

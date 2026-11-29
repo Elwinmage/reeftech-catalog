@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Empty skimmer baskets",
+    "fr": "Vider les paniers de skimmer"
+  },
+  "description": {
+    "en": "Empty the skimmer baskets and the leaves they hold.",
+    "fr": "Vider les paniers de skimmer et les feuilles qu'ils retiennent."
+  },
+  "icon": "mdi:basket-outline",
+  "schedule": {
+    "type": "interval",
+    "unit": "weeks",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

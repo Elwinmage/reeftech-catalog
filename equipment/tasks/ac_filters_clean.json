@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Clean indoor unit filters",
+    "fr": "Nettoyer les filtres des unités intérieures"
+  },
+  "description": {
+    "en": "Take the filters of the indoor units out and wash them.",
+    "fr": "Sortir les filtres des unités intérieures et les laver."
+  },
+  "icon": "mdi:air-filter",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

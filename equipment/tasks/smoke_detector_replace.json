@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Replace smoke detector",
+    "fr": "Remplacer le détecteur de fumée"
+  },
+  "description": {
+    "en": "Replace the detector, whose cell ages.",
+    "fr": "Remplacer le détecteur, dont la cellule vieillit."
+  },
+  "icon": "mdi:smoke-detector-variant",
+  "schedule": {
+    "type": "interval",
+    "unit": "years",
+    "every": {
+      "default": 10,
+      "min": 5,
+      "max": 20
+    }
+  }
+}

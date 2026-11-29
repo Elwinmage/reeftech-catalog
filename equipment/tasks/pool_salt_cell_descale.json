@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Descale salt chlorinator cell",
+    "fr": "Détartrer la cellule de l'électrolyseur"
+  },
+  "description": {
+    "en": "Descale the plates of the cell in dilute acid.",
+    "fr": "Détartrer les plaques de la cellule à l'acide dilué."
+  },
+  "icon": "mdi:spray-bottle",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 3,
+      "min": 1,
+      "max": 6
+    }
+  }
+}

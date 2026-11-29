@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Robot mower: winterize",
+    "fr": "Tondeuse robot : hivernage"
+  },
+  "description": {
+    "en": "Clean the mower and store it for the winter.",
+    "fr": "Nettoyer la tondeuse et la remiser pour l'hiver."
+  },
+  "icon": "mdi:robot-mower-outline",
+  "schedule": {
+    "type": "seasonal",
+    "month": 11,
+    "day": 15,
+    "window_days": 30
+  }
+}

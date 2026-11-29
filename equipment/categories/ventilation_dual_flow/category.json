@@ -1,0 +1,18 @@
+{
+  "name": {
+    "en": "Dual-flow ventilation unit",
+    "fr": "VMC double flux"
+  },
+  "scopes": [
+    "home"
+  ],
+  "icon": "mdi:fan",
+  "maintenance": [
+    {
+      "task": "vmc_vent_clean"
+    },
+    {
+      "task": "vmc_filter_replace"
+    }
+  ]
+}

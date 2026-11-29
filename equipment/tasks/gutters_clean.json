@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Clean gutters",
+    "fr": "Nettoyer les gouttières"
+  },
+  "description": {
+    "en": "Clear the gutters of leaves before the winter rains.",
+    "fr": "Dégager les gouttières des feuilles avant les pluies d'hiver."
+  },
+  "icon": "mdi:home-roof",
+  "schedule": {
+    "type": "seasonal",
+    "month": 11,
+    "day": 15,
+    "window_days": 30
+  }
+}

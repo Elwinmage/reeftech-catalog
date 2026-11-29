@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Robot: check brushes and tracks",
+    "fr": "Robot : vérifier les brosses et les chenilles"
+  },
+  "description": {
+    "en": "Check the brushes and the tracks of the robot.",
+    "fr": "Vérifier les brosses et les chenilles du robot."
+  },
+  "icon": "mdi:brush",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 6,
+      "min": 3,
+      "max": 12
+    }
+  }
+}

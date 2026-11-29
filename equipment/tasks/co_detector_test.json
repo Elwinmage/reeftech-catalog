@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Test CO detector",
+    "fr": "Tester le détecteur de CO"
+  },
+  "description": {
+    "en": "Press the test button of the carbon monoxide detector.",
+    "fr": "Appuyer sur le bouton test du détecteur de monoxyde de carbone."
+  },
+  "icon": "mdi:molecule-co",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

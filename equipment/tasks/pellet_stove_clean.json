@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Pellet stove: empty ash pan, clean burn pot",
+    "fr": "Poêle à granulés : vider le cendrier, nettoyer le creuset"
+  },
+  "description": {
+    "en": "Empty the ash pan and clean the burn pot.",
+    "fr": "Vider le cendrier et nettoyer le creuset."
+  },
+  "icon": "mdi:fireplace",
+  "schedule": {
+    "type": "interval",
+    "unit": "weeks",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Range hood: replace carbon filter",
+    "fr": "Hotte : remplacer le filtre charbon"
+  },
+  "description": {
+    "en": "Replace the carbon filter of a recirculating hood.",
+    "fr": "Remplacer le filtre charbon d'une hotte à recyclage."
+  },
+  "icon": "mdi:grain",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 6,
+      "min": 3,
+      "max": 12
+    }
+  }
+}

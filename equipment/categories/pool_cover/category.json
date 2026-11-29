@@ -1,0 +1,15 @@
+{
+  "name": {
+    "en": "Pool cover",
+    "fr": "Volet ou bâche de piscine"
+  },
+  "scopes": [
+    "pool"
+  ],
+  "icon": "mdi:window-shutter",
+  "maintenance": [
+    {
+      "task": "pool_cover_clean"
+    }
+  ]
+}

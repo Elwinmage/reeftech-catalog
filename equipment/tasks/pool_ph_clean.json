@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Clean pH probe",
+    "fr": "Nettoyer la sonde pH"
+  },
+  "description": {
+    "en": "Clean the tip of the pH probe.",
+    "fr": "Nettoyer l'extrémité de la sonde pH."
+  },
+  "icon": "mdi:test-tube-empty",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

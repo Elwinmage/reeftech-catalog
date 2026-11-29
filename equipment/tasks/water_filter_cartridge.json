@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Replace water inlet filter cartridge",
+    "fr": "Remplacer la cartouche du filtre d'arrivée d'eau"
+  },
+  "description": {
+    "en": "Replace the cartridge of the inlet filter.",
+    "fr": "Remplacer la cartouche du filtre d'arrivée d'eau."
+  },
+  "icon": "mdi:water-opacity",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 6,
+      "min": 3,
+      "max": 12
+    }
+  }
+}

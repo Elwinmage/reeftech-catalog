@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Test residual-current device",
+    "fr": "Tester le disjoncteur différentiel"
+  },
+  "description": {
+    "en": "Press the test button of the residual-current devices.",
+    "fr": "Appuyer sur le bouton test des disjoncteurs différentiels."
+  },
+  "icon": "mdi:flash-alert",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 6,
+      "min": 3,
+      "max": 12
+    }
+  }
+}

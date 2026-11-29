@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Calibrate EC probe",
+    "fr": "Étalonner la sonde EC (conductivité)"
+  },
+  "description": {
+    "en": "Calibrate the conductivity probe with its standard.",
+    "fr": "Étalonner la sonde de conductivité avec son étalon."
+  },
+  "icon": "mdi:tune-variant",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 3,
+      "min": 1,
+      "max": 6
+    }
+  }
+}

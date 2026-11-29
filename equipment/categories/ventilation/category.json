@@ -9,9 +9,6 @@
   "icon": "mdi:hvac",
   "maintenance": [
     {
-      "task": "vmc_filter_replace"
-    },
-    {
       "task": "vmc_vent_clean"
     }
   ]

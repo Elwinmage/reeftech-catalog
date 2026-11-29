@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Bleed radiators",
+    "fr": "Purger les radiateurs"
+  },
+  "description": {
+    "en": "Bleed the radiators before the heating season.",
+    "fr": "Purger les radiateurs avant la saison de chauffe."
+  },
+  "icon": "mdi:radiator",
+  "schedule": {
+    "type": "seasonal",
+    "month": 10,
+    "day": 1,
+    "window_days": 30
+  }
+}

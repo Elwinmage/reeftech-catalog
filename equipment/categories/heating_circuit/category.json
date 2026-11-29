@@ -1,0 +1,30 @@
+{
+  "name": {
+    "en": "Central heating circuit",
+    "fr": "Circuit de chauffage central"
+  },
+  "scopes": [
+    "home"
+  ],
+  "icon": "mdi:radiator",
+  "maintenance": [
+    {
+      "task": "radiators_bleed"
+    },
+    {
+      "task": "heating_pressure_check"
+    },
+    {
+      "task": "heating_sludge_filter_clean"
+    },
+    {
+      "task": "expansion_vessel_check"
+    },
+    {
+      "task": "heating_power_flush"
+    },
+    {
+      "task": "thermostat_batteries"
+    }
+  ]
+}

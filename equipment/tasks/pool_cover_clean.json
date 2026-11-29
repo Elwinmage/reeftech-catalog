@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Clean pool cover",
+    "fr": "Nettoyer le volet ou la bâche"
+  },
+  "description": {
+    "en": "Clean the cover and check its slats and straps.",
+    "fr": "Nettoyer le volet ou la bâche et contrôler lames et sangles."
+  },
+  "icon": "mdi:window-shutter",
+  "schedule": {
+    "type": "seasonal",
+    "month": 4,
+    "day": 1,
+    "window_days": 30
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Replace dosing pump strainer",
+    "fr": "Remplacer la crépine de la pompe doseuse"
+  },
+  "description": {
+    "en": "Replace the strainer of the dosing pump.",
+    "fr": "Remplacer la crépine de la pompe doseuse."
+  },
+  "icon": "mdi:filter-outline",
+  "schedule": {
+    "type": "interval",
+    "unit": "years",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 2
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Replace thermostat and radiator valve batteries",
+    "fr": "Remplacer les piles des thermostats et des têtes connectées"
+  },
+  "description": {
+    "en": "Replace the batteries of the thermostat and of the radiator valves.",
+    "fr": "Remplacer les piles du thermostat et des têtes thermostatiques."
+  },
+  "icon": "mdi:battery-sync",
+  "schedule": {
+    "type": "seasonal",
+    "month": 9,
+    "day": 1,
+    "window_days": 30
+  }
+}

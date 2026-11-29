@@ -1,0 +1,24 @@
+{
+  "name": {
+    "en": "Irrigation",
+    "fr": "Arrosage"
+  },
+  "scopes": [
+    "home"
+  ],
+  "icon": "mdi:sprinkler",
+  "maintenance": [
+    {
+      "task": "irrigation_prefilter"
+    },
+    {
+      "task": "irrigation_winterize"
+    },
+    {
+      "task": "irrigation_restart"
+    },
+    {
+      "task": "irrigation_controller_batteries"
+    }
+  ]
+}

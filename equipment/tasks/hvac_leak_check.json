@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Refrigerant leak check",
+    "fr": "Contrôle d'étanchéité du fluide frigorigène"
+  },
+  "description": {
+    "en": "Refrigerant leak check, required above 2 tonnes of CO2 equivalent.",
+    "fr": "Contrôle d'étanchéité du fluide frigorigène, obligatoire au-delà de 2 t équivalent CO2."
+  },
+  "icon": "mdi:gauge",
+  "schedule": {
+    "type": "interval",
+    "unit": "years",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 2
+    }
+  },
+  "regulatory": true
+}

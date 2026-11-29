@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Clean the outdoor unit",
+    "fr": "Nettoyer l'unité extérieure"
+  },
+  "description": {
+    "en": "Clear the outdoor unit: leaves, dust, fins.",
+    "fr": "Dégager l'unité extérieure : feuilles, poussière, ailettes."
+  },
+  "icon": "mdi:hvac",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 6,
+      "min": 3,
+      "max": 12
+    }
+  }
+}

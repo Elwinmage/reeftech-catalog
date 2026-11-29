@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Replace smoke detector batteries",
+    "fr": "Remplacer les piles des détecteurs de fumée"
+  },
+  "description": {
+    "en": "Replace the batteries of the smoke detectors.",
+    "fr": "Remplacer les piles des détecteurs de fumée."
+  },
+  "icon": "mdi:battery-alert",
+  "schedule": {
+    "type": "interval",
+    "unit": "years",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 2
+    }
+  }
+}

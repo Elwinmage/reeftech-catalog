@@ -4,13 +4,27 @@
     "fr": "Pompe à chaleur"
   },
   "scopes": [
-    "pool",
     "home"
   ],
   "icon": "mdi:heat-pump",
   "maintenance": [
     {
       "task": "heat_pump_evaporator_clean"
+    },
+    {
+      "task": "hp_outdoor_clean"
+    },
+    {
+      "task": "hp_circuit_filter_clean"
+    },
+    {
+      "task": "heating_pressure_check"
+    },
+    {
+      "task": "hvac_pro_service"
+    },
+    {
+      "task": "hvac_leak_check"
     }
   ]
 }

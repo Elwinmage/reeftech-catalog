@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Power flush the heating circuit",
+    "fr": "Désembouage du circuit"
+  },
+  "description": {
+    "en": "Power flush the circuit, which silts up over the years.",
+    "fr": "Désembouer le circuit, qui s'encrasse au fil des années."
+  },
+  "icon": "mdi:water-sync",
+  "schedule": {
+    "type": "interval",
+    "unit": "years",
+    "every": {
+      "default": 5,
+      "min": 2,
+      "max": 10
+    }
+  }
+}

@@ -13,6 +13,15 @@
     },
     {
       "task": "pool_restart"
+    },
+    {
+      "task": "pool_skimmer_baskets"
+    },
+    {
+      "task": "pool_waterline_clean"
+    },
+    {
+      "task": "pool_water_analysis"
     }
   ]
 }

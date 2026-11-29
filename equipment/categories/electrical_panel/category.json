@@ -1,0 +1,15 @@
+{
+  "name": {
+    "en": "Electrical panel",
+    "fr": "Tableau électrique"
+  },
+  "scopes": [
+    "home"
+  ],
+  "icon": "mdi:flash",
+  "maintenance": [
+    {
+      "task": "rcd_test"
+    }
+  ]
+}

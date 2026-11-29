@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Smoke detector",
+    "fr": "Détecteur de fumée"
+  },
+  "scopes": [
+    "home"
+  ],
+  "icon": "mdi:smoke-detector",
+  "maintenance": [
+    {
+      "task": "smoke_detector_test"
+    },
+    {
+      "task": "smoke_detector_battery"
+    },
+    {
+      "task": "smoke_detector_replace"
+    }
+  ]
+}

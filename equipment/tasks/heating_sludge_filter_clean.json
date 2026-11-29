@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Clean sludge / magnetic filter",
+    "fr": "Nettoyer le pot à boues (filtre magnétique)"
+  },
+  "description": {
+    "en": "Clean the sludge or magnetic filter of the circuit.",
+    "fr": "Nettoyer le pot à boues ou le filtre magnétique du circuit."
+  },
+  "icon": "mdi:magnet",
+  "schedule": {
+    "type": "seasonal",
+    "month": 9,
+    "day": 1,
+    "window_days": 30
+  }
+}

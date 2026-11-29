@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Clean ORP probe",
+    "fr": "Nettoyer la sonde Redox (ORP)"
+  },
+  "description": {
+    "en": "Clean the tip of the ORP probe.",
+    "fr": "Nettoyer l'extrémité de la sonde Redox."
+  },
+  "icon": "mdi:test-tube-empty",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

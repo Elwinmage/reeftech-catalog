@@ -1,0 +1,15 @@
+{
+  "name": {
+    "en": "Water inlet filter",
+    "fr": "Filtre d'arrivée d'eau"
+  },
+  "scopes": [
+    "home"
+  ],
+  "icon": "mdi:water-opacity",
+  "maintenance": [
+    {
+      "task": "water_filter_cartridge"
+    }
+  ]
+}

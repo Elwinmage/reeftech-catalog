@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Full water analysis (TA, TH, stabilizer)",
+    "fr": "Analyse complète de l'eau (TAC, TH, stabilisant)"
+  },
+  "description": {
+    "en": "Full analysis: total alkalinity, hardness, stabilizer.",
+    "fr": "Analyse complète : TAC, TH, stabilisant."
+  },
+  "icon": "mdi:test-tube",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

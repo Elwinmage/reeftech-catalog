@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Replace filter sand",
+    "fr": "Remplacer le sable du filtre"
+  },
+  "description": {
+    "en": "Replace the sand of the filter, which packs down over the years.",
+    "fr": "Remplacer le sable du filtre, qui se colmate au fil des années."
+  },
+  "icon": "mdi:grain",
+  "schedule": {
+    "type": "interval",
+    "unit": "years",
+    "every": {
+      "default": 5,
+      "min": 2,
+      "max": 10
+    }
+  }
+}

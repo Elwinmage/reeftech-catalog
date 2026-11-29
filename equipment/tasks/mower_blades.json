@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Robot mower: replace blades",
+    "fr": "Tondeuse robot : changer les lames"
+  },
+  "description": {
+    "en": "Replace the blades of the robot mower.",
+    "fr": "Changer les lames de la tondeuse robot."
+  },
+  "icon": "mdi:robot-mower",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 2,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

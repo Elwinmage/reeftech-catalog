@@ -1,0 +1,33 @@
+{
+  "name": {
+    "en": "Pool heat pump",
+    "fr": "Pompe à chaleur de piscine"
+  },
+  "scopes": [
+    "pool"
+  ],
+  "icon": "mdi:heat-pump",
+  "maintenance": [
+    {
+      "task": "heat_pump_evaporator_clean"
+    },
+    {
+      "task": "pool_hp_condensate_check"
+    },
+    {
+      "task": "pool_hp_flow_check"
+    },
+    {
+      "task": "pool_hp_fittings_check"
+    },
+    {
+      "task": "pool_hp_drain"
+    },
+    {
+      "task": "pool_hp_cover"
+    },
+    {
+      "task": "pool_hp_pro_check"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": {
+    "en": "Carbon monoxide detector",
+    "fr": "Détecteur de monoxyde de carbone"
+  },
+  "scopes": [
+    "home"
+  ],
+  "icon": "mdi:molecule-co",
+  "maintenance": [
+    {
+      "task": "co_detector_test"
+    }
+  ]
+}

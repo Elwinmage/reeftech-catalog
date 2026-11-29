@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Professional check (refrigerant, electrical)",
+    "fr": "Contrôle par un professionnel (fluide, électrique)"
+  },
+  "description": {
+    "en": "Check by a professional: refrigerant and electrical side.",
+    "fr": "Contrôle par un professionnel : fluide frigorigène et partie électrique."
+  },
+  "icon": "mdi:account-hard-hat",
+  "schedule": {
+    "type": "interval",
+    "unit": "years",
+    "every": {
+      "default": 2,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

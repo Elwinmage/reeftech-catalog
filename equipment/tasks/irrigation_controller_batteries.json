@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Irrigation: replace controller batteries",
+    "fr": "Arrosage : remplacer les piles du programmateur"
+  },
+  "description": {
+    "en": "Replace the batteries of the controller.",
+    "fr": "Remplacer les piles du programmateur."
+  },
+  "icon": "mdi:battery",
+  "schedule": {
+    "type": "seasonal",
+    "month": 4,
+    "day": 1,
+    "window_days": 30
+  }
+}

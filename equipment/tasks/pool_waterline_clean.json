@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Clean the waterline",
+    "fr": "Nettoyer la ligne d'eau"
+  },
+  "description": {
+    "en": "Clean the waterline before the grease sets.",
+    "fr": "Nettoyer la ligne d'eau avant que le gras ne s'incruste."
+  },
+  "icon": "mdi:waves",
+  "schedule": {
+    "type": "interval",
+    "unit": "weeks",
+    "every": {
+      "default": 2,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

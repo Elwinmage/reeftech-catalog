@@ -1,0 +1,21 @@
+{
+  "name": {
+    "en": "Test smoke detectors",
+    "fr": "Tester les détecteurs de fumée"
+  },
+  "description": {
+    "en": "Press the test button of every detector.",
+    "fr": "Appuyer sur le bouton test de chaque détecteur."
+  },
+  "icon": "mdi:smoke-detector",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 4
+    }
+  },
+  "regulatory": true
+}

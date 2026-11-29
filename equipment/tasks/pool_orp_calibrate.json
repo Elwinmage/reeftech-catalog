@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Calibrate ORP probe",
+    "fr": "Étalonner la sonde Redox (ORP)"
+  },
+  "description": {
+    "en": "Calibrate the ORP probe with its buffer solution.",
+    "fr": "Étalonner la sonde Redox avec sa solution étalon."
+  },
+  "icon": "mdi:tune-variant",
+  "schedule": {
+    "type": "interval",
+    "unit": "months",
+    "every": {
+      "default": 3,
+      "min": 1,
+      "max": 6
+    }
+  }
+}

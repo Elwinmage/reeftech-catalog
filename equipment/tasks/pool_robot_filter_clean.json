@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Robot: clean the filter",
+    "fr": "Robot : nettoyer le filtre"
+  },
+  "description": {
+    "en": "Rinse the filter of the robot after its cycles.",
+    "fr": "Rincer le filtre du robot après ses cycles."
+  },
+  "icon": "mdi:robot-vacuum",
+  "schedule": {
+    "type": "interval",
+    "unit": "weeks",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Check fittings, leaks and flow switch",
+    "fr": "Vérifier les raccords, les fuites et le contacteur de débit"
+  },
+  "description": {
+    "en": "Check the fittings, the leaks and the flow switch.",
+    "fr": "Vérifier les raccords, les fuites et le contacteur de débit."
+  },
+  "icon": "mdi:pipe-leak",
+  "schedule": {
+    "type": "seasonal",
+    "month": 4,
+    "day": 1,
+    "window_days": 30
+  }
+}

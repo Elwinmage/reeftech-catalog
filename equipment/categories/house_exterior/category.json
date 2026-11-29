@@ -1,0 +1,15 @@
+{
+  "name": {
+    "en": "House exterior",
+    "fr": "Extérieur de la maison"
+  },
+  "scopes": [
+    "home"
+  ],
+  "icon": "mdi:home-outline",
+  "maintenance": [
+    {
+      "task": "gutters_clean"
+    }
+  ]
+}

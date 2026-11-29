@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Check expansion vessel",
+    "fr": "Contrôler le vase d'expansion"
+  },
+  "description": {
+    "en": "Check the pressure of the expansion vessel.",
+    "fr": "Contrôler la pression du vase d'expansion."
+  },
+  "icon": "mdi:gauge-low",
+  "schedule": {
+    "type": "interval",
+    "unit": "years",
+    "every": {
+      "default": 1,
+      "min": 1,
+      "max": 2
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "en": "Pellet or wood stove",
+    "fr": "Poêle à granulés ou à bois"
+  },
+  "scopes": [
+    "home"
+  ],
+  "icon": "mdi:fireplace",
+  "maintenance": [
+    {
+      "task": "pellet_stove_clean"
+    },
+    {
+      "task": "chimney_sweep"
+    },
+    {
+      "task": "boiler_service",
+      "schedule": {
+        "type": "seasonal",
+        "month": 9,
+        "day": 15,
+        "window_days": 30
+      }
+    }
+  ]
+}

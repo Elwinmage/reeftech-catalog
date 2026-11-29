@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Check condensate drain",
+    "fr": "Vérifier l'écoulement des condensats"
+  },
+  "description": {
+    "en": "Check that the condensate drains away freely.",
+    "fr": "Vérifier que les condensats s'écoulent librement."
+  },
+  "icon": "mdi:water-outline",
+  "schedule": {
+    "type": "seasonal",
+    "month": 4,
+    "day": 1,
+    "window_days": 30
+  }
+}

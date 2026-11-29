@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Irrigation: restart",
+    "fr": "Arrosage : remise en service"
+  },
+  "description": {
+    "en": "Restart the circuit and check every zone.",
+    "fr": "Remettre le circuit en service et vérifier chaque zone."
+  },
+  "icon": "mdi:sprinkler-variant",
+  "schedule": {
+    "type": "seasonal",
+    "month": 4,
+    "day": 1,
+    "window_days": 30
+  }
+}

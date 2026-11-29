@@ -1,0 +1,20 @@
+{
+  "name": {
+    "en": "Clean filter cartridge",
+    "fr": "Nettoyer la cartouche du filtre"
+  },
+  "description": {
+    "en": "Take the cartridge out, hose it down, soak it when it stays grey.",
+    "fr": "Sortir la cartouche, la rincer au jet, la laisser tremper quand elle reste grise."
+  },
+  "icon": "mdi:filter",
+  "schedule": {
+    "type": "interval",
+    "unit": "weeks",
+    "every": {
+      "default": 2,
+      "min": 1,
+      "max": 4
+    }
+  }
+}

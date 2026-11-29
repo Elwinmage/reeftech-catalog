@@ -1,0 +1,17 @@
+{
+  "name": {
+    "en": "Irrigation: purge before frost",
+    "fr": "Arrosage : purger avant le gel"
+  },
+  "description": {
+    "en": "Purge the circuit and the valves before the frost.",
+    "fr": "Purger le circuit et les électrovannes avant le gel."
+  },
+  "icon": "mdi:snowflake",
+  "schedule": {
+    "type": "seasonal",
+    "month": 11,
+    "day": 1,
+    "window_days": 30
+  }
+}

@@ -10,6 +10,9 @@
   "maintenance": [
     {
       "task": "pool_prefilter_clean"
+    },
+    {
+      "task": "pool_prefilter_seal_check"
     }
   ]
 }
