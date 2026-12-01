@@ -39,6 +39,6 @@ python scripts/validate.py
 pytest
 ```
 
-The lists of `README.md` are refreshed automatically after the merge: a pull
+The lists of `README.md` and of its translations are refreshed automatically after the merge: a pull
 request only adds the folder of its entry, so that two open pull requests never
 conflict on the README.

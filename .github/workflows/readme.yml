@@ -1,6 +1,7 @@
 name: README lists
 
-# The lists of README.md are written from the catalog by scripts/readme_catalog.py.
+# The lists of README.md and of its translations (doc/<lang>/README.<lang>.md) are
+# written from the catalog by scripts/readme_catalog.py.
 # They are refreshed here, after a merge, and not checked on pull requests: a
 # contributor only adds the folder of an entry, and two open pull requests never
 # conflict on the README.
@@ -40,14 +41,14 @@ jobs:
           python-version: "3.13"
       - name: Refresh the lists
         run: python scripts/readme_catalog.py
-      - name: Commit the README
+      - name: Commit the READMEs
         run: |
-          if git diff --quiet -- README.md; then
+          if git diff --quiet -- README.md doc; then
             echo "README lists already up to date"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md doc/*/README.*.md
           git commit -m "docs: refresh the catalog lists of the README"
           git push origin HEAD:main

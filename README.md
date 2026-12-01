@@ -1,5 +1,19 @@
 # reeftech-catalog
 
+[![GH-last-commit](https://img.shields.io/github/last-commit/Elwinmage/reeftech-catalog.svg?style=flat-square)](https://github.com/Elwinmage/reeftech-catalog/commits/main)
+[![CI](https://img.shields.io/github/actions/workflow/status/Elwinmage/reeftech-catalog/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/Elwinmage/reeftech-catalog/actions/workflows/ci.yml)
+[![License: CC BY 4.0 / MIT](https://img.shields.io/badge/License-CC%20BY%204.0%20%2F%20MIT-yellow.svg?style=flat-square)](https://github.com/Elwinmage/reeftech-catalog/blob/main/LICENSE.md)
+
+**Supported languages:**
+[<img src="https://flagcdn.com/48x36/fr.png" width="24" height="18" alt="Français" />](doc/fr/README.fr.md)
+[<img src="https://flagcdn.com/48x36/gb.png" width="24" height="18" alt="English" />](README.md)
+[<img src="https://flagcdn.com/48x36/es.png" width="24" height="18" alt="Español" />](doc/es/README.es.md)
+[<img src="https://flagcdn.com/48x36/de.png" width="24" height="18" alt="Deutsch" />](doc/de/README.de.md)
+[<img src="https://flagcdn.com/48x36/pl.png" width="24" height="18" alt="Polski" />](doc/pl/README.pl.md)
+[<img src="https://flagcdn.com/48x36/pt.png" width="24" height="18" alt="Português" />](doc/pt/README.pt.md)
+[<img src="https://flagcdn.com/48x36/it.png" width="24" height="18" alt="Italiano" />](doc/it/README.it.md)
+[<img src="https://flagcdn.com/48x36/nl.png" width="24" height="18" alt="Nederlands" />](doc/nl/README.nl.md)
+
 Data catalog of the ReefTech ecosystem: non-connected equipment with their
 maintenance tasks, dosing supplements, reference parameters and water tests. Adding a heater model or a new
 supplement is a pull request here, not a new release of the integrations or of
@@ -176,7 +190,7 @@ pip install -r requirements.txt
 pre-commit install                  # same checks as the CI, before each commit
 python scripts/validate.py          # errors fail, warnings are listed
 python scripts/validate.py --strict # warnings fail too
-python scripts/readme_catalog.py    # refresh the lists of this README (the CI does it after a merge)
+python scripts/readme_catalog.py    # refresh the lists of the READMEs (the CI does it after a merge)
 pytest --cov=scripts --cov=client
 python scripts/sync_client.py --base .. [--check]  # refresh the integrations' copies
 ```
