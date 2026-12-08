@@ -78,6 +78,8 @@ TARGETS: dict[str, tuple[str, tuple[Reads, ...]]] = {
         (Reads("equipment", ("aquarium",)),),
     ),
     "ha-maintenance-hub": ("maintenance_hub", (Reads("equipment"),)),
+    # Supplements of the Reefdoser EVO heads (bottle visuals and names)
+    "ha-aquamedic-component": ("aquamedic", (Reads("supplements"),)),
     "catalog-editor": ("catalog_editor", ()),
     # Reads the sections of another catalog (declared with register_section),
     # whose own tools write its snapshots: only the client comes from here
