@@ -12,6 +12,7 @@ copied into each integration by `scripts/sync_client.py`.
 | `maintenance_hub` | equipment | everything |
 | `redsea` | supplements | everything |
 | `redsea`, `reeftank` | water_tests | everything (ReefDose turns a titration amount into a value with `catalog_conversion.py`) |
+| `reef-colorimeter` (ESP32 firmware) | water_tests | entries whose test has a `chart`; it reads `water_tests-latest/manifest.json` and the entry archives itself, without the client |
 | `redsea`, `reeftank` | parameters | everything (ReefDose offers the parameters with a `regulation` block; the cards take their units and bands from it) |
 
 Both maintenance integrations may be installed together; each keeps its own

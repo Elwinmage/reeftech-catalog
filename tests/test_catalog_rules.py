@@ -349,3 +349,59 @@ def test_parameter_regulation(validators, ctx):
     }
     found = draft(validators, ctx, "parameter", "zn", no_target).errors
     assert any("needs range.optimal" in e for e in found)
+
+
+def chart(*values, area=None):
+    area = area or {"x": 0.5, "y": 0.5, "w": 0.1, "h": 0.1}
+    return {
+        "view": "top",
+        "card": {"width_mm": 110, "height_mm": 75},
+        "swatches": [{"value": v, "areas": [area]} for v in values],
+    }
+
+
+def direct_chart(**test):
+    base = {
+        "parameter": "no3",
+        "unit": "ppm",
+        "method": "direct",
+        "range": {"min": 0, "max": 50},
+        "chart": chart(0, 5, 50),
+    }
+    data = water_test(**(base | test))
+    del data["tests"][0]["table"]
+    return data
+
+
+def test_water_test_chart(validators, ctx):
+    ctx.parameters["no3"] = {"symbol": "NO3", "unit": "ppm"}
+
+    def errors(data):
+        return draft(validators, ctx, "water_test", "a", data).errors
+
+    assert errors(direct_chart()) == []
+    # Swatches by strictly increasing value
+    assert any(
+        "strictly increasing" in e for e in errors(direct_chart(chart=chart(0, 5, 5)))
+    )
+    # The range, when given, spans the chart
+    assert any(
+        "span the chart" in e for e in errors(direct_chart(range={"min": 0, "max": 20}))
+    )
+    without_range = direct_chart()
+    del without_range["tests"][0]["range"]
+    assert errors(without_range) == []
+    # Sampling areas stay inside the card
+    edge = chart(0, 50, area={"x": 0.98, "y": 0.5, "w": 0.1, "h": 0.1})
+    assert any(
+        "area outside the card" in e
+        for e in errors(direct_chart(chart=edge, range={"min": 0, "max": 50}))
+    )
+    # Values plausible for the parameter
+    assert any(
+        "implausible" in e
+        for e in errors(direct_chart(chart=chart(0, 900), range={"min": 0, "max": 900}))
+    )
+    # A titration is not read on a chart
+    titration = water_test(chart=chart(0, 5))
+    assert any("only a direct test" in e for e in errors(titration))

@@ -25,7 +25,7 @@ de kaarten.
 | `equipment` | takenbibliotheek, apparatuurcategorieën (generieke afbeelding en taken), apparatuurmodellen | [reef_maintenance](https://github.com/Elwinmage/ha-reef-maintenance-component) (bereik `aquarium`), [maintenance_hub](https://github.com/Elwinmage/ha-maintenance-hub) (alle bereiken) | ha-reef-card (RSPower-stopcontacten, onderhoudsweergave), kaart van de maintenance hub |
 | `supplements` | supplementen, afbeeldingen van de flessen, doseergegevens | [redsea](https://github.com/Elwinmage/ha-reefbeat-component) | ha-reef-card (ReefDose) |
 | `parameters` | waterparameters: eenheid, referentiebereik en, voor de parameters die ReefDose kan regelen, de `regulation`-gegevens (tolerantie, grootste dagelijkse correctie, stap) | [redsea](https://github.com/Elwinmage/ha-reefbeat-component), [reeftank](https://github.com/Elwinmage/ha-reeftank-component) | ha-reef-card (rifparameters, ReefDose) |
-| `water_tests` | watertestkits en elektronische meters, met de omrekentabellen van hun titraties | [redsea](https://github.com/Elwinmage/ha-reefbeat-component), [reeftank](https://github.com/Elwinmage/ha-reeftank-component) | ha-reef-card (ReefDose) |
+| `water_tests` | watertestkits en elektronische meters, met de omrekentabellen van hun titraties en de kleurvlakken van hun kleurenkaarten | [redsea](https://github.com/Elwinmage/ha-reefbeat-component), [reeftank](https://github.com/Elwinmage/ha-reeftank-component), [reef-colorimeter](https://github.com/Elwinmage/reef-colorimeter-firmware) | ha-reef-card (ReefDose) |
 
 De kaarten gaan nooit het netwerk op: de integraties downloaden de releases, controleren
 ze, bewaren ze onder `<config>` en bieden ze lokaal aan, met een ingebouwde

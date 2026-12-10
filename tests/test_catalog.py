@@ -428,6 +428,7 @@ def test_release_water_tests_summary(root, tmp_path):
     manifest = make_release.build(root, "water_tests", "2026.11.0", tmp_path / "out")
     entry = manifest["entries"]["water_test.rs"]
     assert entry["brand"] == "Red Sea" and entry["parameters"] == ["no3"]
+    assert entry["chart"] is False
     assert manifest["section"] == "water_tests"
 
 

@@ -89,6 +89,8 @@ def _summary(root: Path, section: str, entry: Entry) -> dict:
         data = read_json(entry.files["water_test.json"])
         summary["brand"] = data["brand"]
         summary["parameters"] = [test["parameter"] for test in data["tests"]]
+        # Colour readers only download the tests read on a colour chart
+        summary["chart"] = any("chart" in test for test in data["tests"])
     return summary
 
 

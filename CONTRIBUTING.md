@@ -27,6 +27,14 @@ titration copy the points `amount -> value` of the manufacturer manual into
 `source` and set `verified` to `true` only once checked. Two ranges of the same
 parameter are two products.
 
+A test read on a colour card (method `direct`) can carry a `chart`: the size of
+the card held for reading, how the vial is compared with it (`top` or `side`)
+and its swatches by increasing value, each with one or more plain zones where
+its colour can be sampled (centre and size as fractions of the card). Colour
+readers such as [reef-colorimeter](https://github.com/Elwinmage/reef-colorimeter-firmware)
+only list the tests that have one. The `range` of such a test goes from the
+first to the last swatch.
+
 ## Visuals
 
 Only visuals you are allowed to share under CC BY 4.0: your own photos or

@@ -429,6 +429,29 @@ def _check_table(report, where, table) -> list[float]:
     return values
 
 
+def _check_chart(report, where, key, chart, band) -> None:
+    """Swatches by strictly increasing value, sampling areas inside the card."""
+    values = [swatch["value"] for swatch in chart["swatches"]]
+    if any(prev >= value for prev, value in pairwise(values)):
+        report.error(where, "chart swatches must have strictly increasing values")
+    if band and (band["min"] != values[0] or band["max"] != values[-1]):
+        report.error(
+            where, "range must span the chart, from its first to its last swatch"
+        )
+    for index, swatch in enumerate(chart["swatches"]):
+        for area in swatch["areas"]:
+            if not (
+                area["x"] - area["w"] / 2 >= 0
+                and area["x"] + area["w"] / 2 <= 1
+                and area["y"] - area["h"] / 2 >= 0
+                and area["y"] + area["h"] / 2 <= 1
+            ):
+                report.error(
+                    where, f"chart swatch {index} has an area outside the card"
+                )
+    _check_reading(report, where, key, values)
+
+
 def _check_test(report, where, test, parameters) -> None:
     key = (test["parameter"], test["unit"])
     if parameters:
@@ -449,7 +472,11 @@ def _check_test(report, where, test, parameters) -> None:
             if band["min"] >= band["max"]:
                 report.error(where, "range min must be below max")
             _check_reading(report, where, key, (band["min"], band["max"]))
+        if "chart" in test:
+            _check_chart(report, where, key, test["chart"], band)
         return
+    if "chart" in test:
+        report.error(where, "only a direct test is read on a colour chart")
     if "range" in test:
         report.error(where, "a titration takes its range from its table")
     if "table" not in test:

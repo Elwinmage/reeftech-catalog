@@ -122,6 +122,104 @@
                 }
               }
             }
+          },
+          "chart": {
+            "description": "Direct test read on a colour chart: the swatches printed on the card, in the order of their values. Colour readers (reef-colorimeter) photograph the card once to learn the colours, then read the vial against them.",
+            "type": "object",
+            "required": [
+              "view",
+              "card",
+              "swatches"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "view": {
+                "description": "How the vial is compared with the card: top = vial standing on the card, seen from above; side = vial held in front of the card, seen through its side.",
+                "enum": [
+                  "top",
+                  "side"
+                ]
+              },
+              "card": {
+                "description": "Size of the card held for reading (text upright).",
+                "type": "object",
+                "required": [
+                  "width_mm",
+                  "height_mm"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "width_mm": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "maximum": 400
+                  },
+                  "height_mm": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "maximum": 400
+                  }
+                }
+              },
+              "swatches": {
+                "description": "Swatches by increasing value. A swatch printed several times (on both sides of the vial) lists every copy in areas.",
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 30,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "value",
+                    "areas"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "value": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "areas": {
+                      "description": "Plain zones of the swatch where its colour can be sampled, as fractions of the card size: x, y = centre from the top left corner, w, h = size.",
+                      "type": "array",
+                      "minItems": 1,
+                      "maxItems": 4,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "x",
+                          "y",
+                          "w",
+                          "h"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "x": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "y": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "w": {
+                            "type": "number",
+                            "exclusiveMinimum": 0,
+                            "maximum": 1
+                          },
+                          "h": {
+                            "type": "number",
+                            "exclusiveMinimum": 0,
+                            "maximum": 1
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
           }
         }
       }
