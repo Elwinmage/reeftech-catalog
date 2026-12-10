@@ -1039,7 +1039,7 @@ zodat een pull request alleen de map van zijn item toevoegt.
 </details>
 
 <details>
-<summary><b>Watertests</b> (9, 3 merken, per parameter en merk)</summary>
+<summary><b>Watertests</b> (12, 3 merken, per parameter en merk)</summary>
 
 <details>
 <summary><b>KH</b> (3)</summary>
@@ -1137,6 +1137,48 @@ zodat een pull request alleen de map van zijn item toevoegt.
 |  | Test | Parameters |
 |---|---|---|
 |  | Kalium Potassium Test (colour 2) | K (titratie) |
+
+</details>
+
+</details>
+
+<details>
+<summary><b>NO3</b> (1)</summary>
+
+<details>
+<summary>Red Sea (1)</summary>
+
+|  | Test | Parameters |
+|---|---|---|
+|  | Nitrate Test Kit | NO3 (directe aflezing) |
+
+</details>
+
+</details>
+
+<details>
+<summary><b>I</b> (1)</summary>
+
+<details>
+<summary>Colombo (1)</summary>
+
+|  | Test | Parameters |
+|---|---|---|
+|  | Marine Iodine Test | I (directe aflezing) |
+
+</details>
+
+</details>
+
+<details>
+<summary><b>no2</b> (1)</summary>
+
+<details>
+<summary>Red Sea (1)</summary>
+
+|  | Test | Parameters |
+|---|---|---|
+|  | Nitrite Test Kit | no2 (directe aflezing) |
 
 </details>
 

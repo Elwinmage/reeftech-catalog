@@ -1039,7 +1039,7 @@ une pull request n'ajoute donc que le dossier de son entrée.
 </details>
 
 <details>
-<summary><b>Tests d'eau</b> (9, 3 marques, par paramètre et par marque)</summary>
+<summary><b>Tests d'eau</b> (12, 3 marques, par paramètre et par marque)</summary>
 
 <details>
 <summary><b>KH</b> (3)</summary>
@@ -1137,6 +1137,48 @@ une pull request n'ajoute donc que le dossier de son entrée.
 |  | Test | Paramètres |
 |---|---|---|
 |  | Kalium Potassium Test (colour 2) | K (titrage) |
+
+</details>
+
+</details>
+
+<details>
+<summary><b>NO3</b> (1)</summary>
+
+<details>
+<summary>Red Sea (1)</summary>
+
+|  | Test | Paramètres |
+|---|---|---|
+|  | Nitrate Test Kit | NO3 (lecture directe) |
+
+</details>
+
+</details>
+
+<details>
+<summary><b>I</b> (1)</summary>
+
+<details>
+<summary>Colombo (1)</summary>
+
+|  | Test | Paramètres |
+|---|---|---|
+|  | Marine Iodine Test | I (lecture directe) |
+
+</details>
+
+</details>
+
+<details>
+<summary><b>no2</b> (1)</summary>
+
+<details>
+<summary>Red Sea (1)</summary>
+
+|  | Test | Paramètres |
+|---|---|---|
+|  | Nitrite Test Kit | no2 (lecture directe) |
 
 </details>
 
