@@ -79,6 +79,9 @@ entrée par paramètre ; deux plages du même paramètre donnent deux entrées.
 
 - `method: direct` : la valeur se lit (testeur, nuancier). Une `range`
   facultative indique ce que le test sait lire.
+- `reaction_time_s` (facultatif) : secondes à attendre entre le dernier réactif
+  et la lecture, d'après la notice du kit. Les lecteurs de couleur s'en servent
+  pour leurs minuteries de réaction.
 - `method: titration` : l'utilisateur compte le réactif utilisé (`ml` ou `drops`) et
   la `table` du fabricant (points `amount -> value`) le convertit en valeur ;
   entre deux points la valeur est interpolée linéairement, hors de la table

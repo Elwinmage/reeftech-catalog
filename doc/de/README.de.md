@@ -79,6 +79,9 @@ Eintrag pro Parameter; zwei Bereiche desselben Parameters ergeben zwei Einträge
 
 - `method: direct`: Der Wert wird abgelesen (Messgerät, Farbkarte). Ein optionaler
   `range` gibt an, was der Test ablesen kann.
+- `reaction_time_s` (optional): Sekunden Wartezeit zwischen dem letzten Reagenz
+  und dem Ablesen, laut Anleitung des Kits. Farbleser nutzen sie für ihre
+  Reaktionstimer.
 - `method: titration`: Der Anwender zählt das verbrauchte Reagenz (`ml` oder `drops`), und
   die `table` des Herstellers (Punkte `amount -> value`) macht daraus einen Wert;
   zwischen zwei Punkten wird linear interpoliert, außerhalb der Tabelle

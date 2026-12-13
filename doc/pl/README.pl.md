@@ -79,6 +79,9 @@ wpis na parametr; dwa zakresy tego samego parametru to dwa wpisy.
 
 - `method: direct`: wartość się odczytuje (miernik, skala barw). Opcjonalny
   `range` mówi, co test potrafi odczytać.
+- `reaction_time_s` (opcjonalne): sekundy oczekiwania między ostatnim
+  odczynnikiem a odczytem, według instrukcji zestawu. Czytniki koloru używają
+  tego do swoich minutników reakcji.
 - `method: titration`: użytkownik liczy zużyty odczynnik (`ml` lub `drops`), a
   `table` producenta (punkty `amount -> value`) zamienia to na wartość;
   między dwoma punktami wartość jest interpolowana liniowo, poza tabelą

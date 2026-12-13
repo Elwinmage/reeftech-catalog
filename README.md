@@ -79,6 +79,9 @@ entry per parameter; two ranges of the same parameter are two entries.
 
 - `method: direct`: the value is read (checker, colour chart). An optional
   `range` says what the test can read.
+- `reaction_time_s` (optional): seconds to wait between the last reagent and
+  the reading, as the instructions of the kit say. Colour readers use it for
+  their reaction timers.
 - `method: titration`: the user counts the reagent used (`ml` or `drops`) and
   the manufacturer `table` (points `amount -> value`) turns it into a value;
   between two points the value is interpolated linearly, outside the table

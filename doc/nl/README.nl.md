@@ -79,6 +79,9 @@ item per parameter; twee bereiken van dezelfde parameter zijn twee items.
 
 - `method: direct`: de waarde wordt afgelezen (meter, kleurkaart). Een optionele
   `range` zegt wat de test kan aflezen.
+- `reaction_time_s` (optioneel): seconden wachttijd tussen het laatste reagens
+  en het aflezen, volgens de handleiding van de kit. Kleurlezers gebruiken dit
+  voor hun reactietimers.
 - `method: titration`: de gebruiker telt het gebruikte reagens (`ml` of `drops`) en
   de `table` van de fabrikant (punten `amount -> value`) zet dat om in een waarde;
   tussen twee punten wordt lineair geïnterpoleerd, buiten de tabel

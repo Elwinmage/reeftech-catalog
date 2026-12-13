@@ -79,6 +79,9 @@ entrada por parámetro; dos rangos del mismo parámetro son dos entradas.
 
 - `method: direct`: el valor se lee (medidor, carta de colores). Un `range`
   opcional indica lo que el test puede leer.
+- `reaction_time_s` (opcional): segundos de espera entre el último reactivo y
+  la lectura, según las instrucciones del kit. Los lectores de color lo usan
+  para sus temporizadores de reacción.
 - `method: titration`: el usuario cuenta el reactivo empleado (`ml` o `drops`) y
   la `table` del fabricante (puntos `amount -> value`) lo convierte en un valor;
   entre dos puntos el valor se interpola linealmente, fuera de la tabla

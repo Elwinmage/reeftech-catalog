@@ -35,6 +35,10 @@ readers such as [reef-colorimeter](https://github.com/Elwinmage/reef-colorimeter
 only list the tests that have one. The `range` of such a test goes from the
 first to the last swatch.
 
+When the instructions of the kit give a waiting time between the last reagent
+and the reading, put it in `reaction_time_s` (seconds): colour readers start
+their reaction timer with it.
+
 ## Visuals
 
 Only visuals you are allowed to share under CC BY 4.0: your own photos or

@@ -384,6 +384,10 @@ def test_water_test_chart(validators, ctx):
     assert any(
         "strictly increasing" in e for e in errors(direct_chart(chart=chart(0, 5, 5)))
     )
+    # Reaction time of the kit: whole seconds, at least one
+    assert errors(direct_chart(reaction_time_s=540)) == []
+    assert errors(direct_chart(reaction_time_s=0)) != []
+    assert errors(direct_chart(reaction_time_s="9 min")) != []
     # The range, when given, spans the chart
     assert any(
         "span the chart" in e for e in errors(direct_chart(range={"min": 0, "max": 20}))

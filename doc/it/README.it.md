@@ -79,6 +79,9 @@ voce per parametro; due intervalli dello stesso parametro sono due voci.
 
 - `method: direct`: il valore si legge (misuratore, scala colorimetrica). Un `range`
   facoltativo dice che cosa il test è in grado di leggere.
+- `reaction_time_s` (facoltativo): secondi di attesa tra l'ultimo reagente e
+  la lettura, secondo le istruzioni del kit. I lettori di colore lo usano per
+  i loro timer di reazione.
 - `method: titration`: l'utente conta il reagente usato (`ml` o `drops`) e
   la `table` del produttore (punti `amount -> value`) lo trasforma in un valore;
   tra due punti il valore è interpolato linearmente, fuori dalla tabella

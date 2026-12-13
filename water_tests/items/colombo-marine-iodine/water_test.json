@@ -6,6 +6,7 @@
       "parameter": "i",
       "unit": "ppb",
       "method": "direct",
+      "reaction_time_s": 1200,
       "range": {
         "min": 0,
         "max": 100

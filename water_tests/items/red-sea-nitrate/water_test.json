@@ -6,6 +6,7 @@
       "parameter": "no3",
       "unit": "ppm",
       "method": "direct",
+      "reaction_time_s": 540,
       "range": {
         "min": 0,
         "max": 50

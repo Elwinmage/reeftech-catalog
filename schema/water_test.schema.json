@@ -60,6 +60,12 @@
               "titration"
             ]
           },
+          "reaction_time_s": {
+            "description": "Seconds to wait between the last reagent and the reading, as the instructions of the kit say. Colour readers (reef-colorimeter) use it for their reaction timers.",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 86400
+          },
           "range": {
             "description": "Values the test can read, for a direct test (a titration takes it from its table).",
             "type": "object",
