@@ -147,6 +147,12 @@ PARAMETERS = CatalogSpec(DOMAIN, "parameters", "Parameters", by_section=True)
 - **Websocket**: the commands take an optional `section`; without it the first
   section answers, so a card that reads a single section need not name it.
   `<domain>/catalog/maintenance` is registered with the equipment section.
+  A domain whose own `<domain>/catalog` command serves another catalog gives
+  its specs another prefix with `websocket` (reeftank, whose
+  `reeftank/catalog` serves its fish and coral species:
+  `websocket="reeftank/dosing"`, so `reeftank/dosing/catalog`...). Such a
+  domain also takes `by_section=True` from its first section on, its plain
+  folders being taken.
 - **Signals**: `signal_catalog_changed(domain)` fires for a change of any
   section, `signal_catalog_changed(domain, section)` for one section.
 - `get_updater(hass, domain, section=None)`, `get_updaters(hass, domain)`.

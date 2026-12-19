@@ -80,6 +80,18 @@ TARGETS: dict[str, tuple[str, tuple[Reads, ...]]] = {
     "ha-maintenance-hub": ("maintenance_hub", (Reads("equipment"),)),
     # Supplements of the Reefdoser EVO heads (bottle visuals and names)
     "ha-aquamedic-component": ("aquamedic", (Reads("supplements"),)),
+    # The third-party dosers it drives (Chihiros): water tests and
+    # parameters for the assisted dosing, supplements for their heads. By
+    # section from the first one: the plain names (`<config>/reeftank/catalog/`)
+    # are those of its species catalog
+    "ha-reeftank-component": (
+        "reeftank",
+        (
+            Reads("water_tests", by_section=True),
+            Reads("parameters", by_section=True),
+            Reads("supplements", by_section=True),
+        ),
+    ),
     "catalog-editor": ("catalog_editor", ()),
     # Reads the sections of another catalog (declared with register_section),
     # whose own tools write its snapshots: only the client comes from here

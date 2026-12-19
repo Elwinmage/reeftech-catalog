@@ -583,10 +583,16 @@ def test_sync_client(root, tmp_path, capsys):
 
     stale = sync_client.sync(base, root=root)
     # redsea: 3 modules + 3 snapshots; reef_maintenance: 3 modules + 1 snapshot;
-    # aquamedic: 3 modules + 1 snapshot; the editor: 4 modules (with the
-    # rules), no snapshot; the house view: 2 modules (no conversion), it reads
-    # another catalog: no snapshot from here
-    assert len(stale) == 20
+    # aquamedic: 3 modules + 1 snapshot; reeftank: 3 modules + 3 snapshots;
+    # the editor: 4 modules (with the rules), no snapshot; the house view:
+    # 2 modules (no conversion), it reads another catalog: no snapshot from here
+    assert len(stale) == 26
+    reeftank = base / "ha-reeftank-component/custom_components/reeftank"
+    # By section from the first one: no plain snapshot
+    assert not (reeftank / "catalog_builtin").exists()
+    assert (reeftank / "catalog_builtin_water_tests/items").is_dir()
+    assert (reeftank / "catalog_builtin_parameters/items").is_dir()
+    assert (reeftank / "catalog_builtin_supplements/items").is_dir()
     house = base / "ha-house-view-component/custom_components/house_view"
     assert sorted(path.name for path in house.iterdir()) == [
         "catalog_pack.py",

@@ -24,7 +24,7 @@ built-in snapshot (`catalog_builtin/` next to this file) and the user folders,
 serves the visuals at `/<domain>_catalog/{builtin,shared,user}/...` (the pack at
 `/reeftech_catalog_pack/<section>/...`) and answers the cards on the websocket
 (`<domain>/catalog`, `<domain>/catalog/subscribe`, and for the equipment section
-`<domain>/catalog/maintenance`).
+`<domain>/catalog/maintenance`; `CatalogSpec.websocket` names them otherwise).
 
 An integration too old for the current release (`min_integration`) does not use
 the shared pack: it keeps the pack of its own folder `<config>/<domain>/catalog/`,
@@ -158,6 +158,15 @@ class CatalogSpec:
     #: Name of the catalog device when the first section of the domain gives it
     #: a name that fits all of them (default: its own title)
     device_title: str | None = None
+    #: Prefix of the websocket commands (`<prefix>/catalog`...), default: the
+    #: domain. For a domain whose own `<domain>/catalog` command serves another
+    #: catalog (reeftank: its fish and coral species)
+    websocket: str | None = None
+
+    @property
+    def command_prefix(self) -> str:
+        """What the websocket commands of the domain start with."""
+        return self.websocket or self.domain
 
     @property
     def suffix(self) -> str:
@@ -803,9 +812,9 @@ async def async_setup_catalog(
         registry[key] = updater
         await updater.async_start()
         await _async_register_paths(hass, updater)
-        _register_websocket(hass, spec.domain)
+        _register_websocket(hass, spec.domain, spec.command_prefix)
         if spec.section == "equipment":
-            _register_maintenance_command(hass, spec.domain)
+            _register_maintenance_command(hass, spec.domain, spec.command_prefix)
     if entry.entry_id not in updater.entry_ids:
         updater.entry_ids.append(entry.entry_id)
     return updater
@@ -871,13 +880,15 @@ def _command_updater(
     return updater
 
 
-def _register_websocket(hass: HomeAssistant, domain: str) -> None:
+def _register_websocket(hass: HomeAssistant, domain: str, prefix: str) -> None:
     """Register the websocket commands of a domain (once per run).
 
     Every command takes an optional `section`; the first section of the domain
     is the default, so that a card asking for a single section need not name it.
+    The commands are named `<prefix>/catalog...` (the prefix: the domain, unless
+    the spec gives another).
     """
-    key = f"websocket_{domain}"
+    key = f"websocket_{prefix}"
     registry = _registry(hass)
     if registry.get(key):
         return
@@ -890,7 +901,7 @@ def _register_websocket(hass: HomeAssistant, domain: str) -> None:
 
     @websocket_command(
         {
-            vol.Required("type"): f"{domain}/catalog",
+            vol.Required("type"): f"{prefix}/catalog",
             vol.Optional("refresh"): bool,
             vol.Optional("section"): str,
         }
@@ -916,7 +927,7 @@ def _register_websocket(hass: HomeAssistant, domain: str) -> None:
 
     @websocket_command(
         {
-            vol.Required("type"): f"{domain}/catalog/subscribe",
+            vol.Required("type"): f"{prefix}/catalog/subscribe",
             vol.Optional("section"): str,
         }
     )
@@ -948,9 +959,11 @@ def _register_websocket(hass: HomeAssistant, domain: str) -> None:
     async_register_command(hass, ws_subscribe)
 
 
-def _register_maintenance_command(hass: HomeAssistant, domain: str) -> None:
-    """Register `<domain>/catalog/maintenance`, for a domain reading equipment."""
-    key = f"websocket_maintenance_{domain}"
+def _register_maintenance_command(
+    hass: HomeAssistant, domain: str, prefix: str
+) -> None:
+    """Register `<prefix>/catalog/maintenance`, for a domain reading equipment."""
+    key = f"websocket_maintenance_{prefix}"
     registry = _registry(hass)
     if registry.get(key):
         return
@@ -958,7 +971,7 @@ def _register_maintenance_command(hass: HomeAssistant, domain: str) -> None:
 
     @websocket_command(
         {
-            vol.Required("type"): f"{domain}/catalog/maintenance",
+            vol.Required("type"): f"{prefix}/catalog/maintenance",
             vol.Exclusive("item_id", "ref"): str,
             vol.Exclusive("category_id", "ref"): str,
         }

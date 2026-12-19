@@ -858,3 +858,28 @@ def test_a_spec_knows_the_repository_of_its_section(monkeypatch):
     assert rt.CatalogSpec("garden", "plants", "P", repo="me/fork").repository == (
         "me/fork"
     )
+
+
+async def test_websocket_prefix(
+    hass, aioclient_mock, release, monkeypatch, hass_ws_client
+):
+    """A domain whose own `<domain>/catalog` serves another catalog names the
+    commands of this one otherwise (reeftank: its species catalog)."""
+    from custom_components import catalog_demo
+
+    spec = replace(SPEC, websocket=f"{DOMAIN}/dosing")
+    assert spec.command_prefix == f"{DOMAIN}/dosing"
+    assert SPEC.command_prefix == DOMAIN
+    monkeypatch.setattr(catalog_demo, "SPECS", [spec])
+    serve(aioclient_mock, release)
+    await setup_entry(hass)
+    assert f"websocket_{DOMAIN}/dosing" in hass.data[rt.DATA_KEY]
+    assert f"websocket_maintenance_{DOMAIN}/dosing" in hass.data[rt.DATA_KEY]
+    client = await hass_ws_client(hass)
+    await client.send_json_auto_id({"type": f"{DOMAIN}/dosing/catalog"})
+    assert (await client.receive_json())["result"]["section"] == "equipment"
+    await client.send_json_auto_id({"type": f"{DOMAIN}/dosing/catalog/maintenance"})
+    assert (await client.receive_json())["success"]
+    # The plain command is left to the domain
+    await client.send_json_auto_id({"type": f"{DOMAIN}/catalog"})
+    assert (await client.receive_json())["error"]["code"] == "unknown_command"
