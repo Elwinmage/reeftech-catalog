@@ -975,13 +975,14 @@ so a pull request only adds the folder of its entry.
 </details>
 
 <details>
-<summary><b>Water parameters</b> (14, by category)</summary>
+<summary><b>Water parameters</b> (17, by category)</summary>
 
 <details>
-<summary><b>physical</b> (4)</summary>
+<summary><b>physical</b> (5)</summary>
 
 | Symbol | Parameter | Unit | Reef range |
 |---|---|---|---|
+| O2 | Dissolved oxygen | mg/L | 6-9 (7) |
 | ORP | ORP | mV | 300-450 (380) |
 | pH | pH | pH | 7.8-8.4 (8.2) |
 | Sal | Salinity | ppt | 33-35 (35) |
@@ -1029,10 +1030,12 @@ so a pull request only adds the folder of its entry.
 </details>
 
 <details>
-<summary><b>nutrient</b> (3)</summary>
+<summary><b>nutrient</b> (5)</summary>
 
 | Symbol | Parameter | Unit | Reef range |
 |---|---|---|---|
+| NH3 | Ammonia (free) | ppm | 0-0.02 (0) |
+| NH4 | Ammonium | ppm | 0-0.1 (0) |
 | NO3 | Nitrate | ppm | 1-10 (5) |
 | NO2 | Nitrite | ppm | 0-0.05 (0) |
 | PO4 | Phosphate | ppm | 0.02-0.1 (0.05) |

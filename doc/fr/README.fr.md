@@ -975,13 +975,14 @@ une pull request n'ajoute donc que le dossier de son entrée.
 </details>
 
 <details>
-<summary><b>Paramètres de l'eau</b> (14, par catégorie)</summary>
+<summary><b>Paramètres de l'eau</b> (17, par catégorie)</summary>
 
 <details>
-<summary><b>physique</b> (4)</summary>
+<summary><b>physique</b> (5)</summary>
 
 | Symbole | Paramètre | Unité | Plage récifale |
 |---|---|---|---|
+| O2 | Oxygène dissous | mg/L | 6-9 (7) |
 | pH | pH | pH | 7.8-8.4 (8.2) |
 | ORP | Potentiel redox | mV | 300-450 (380) |
 | Sal | Salinité | ppt | 33-35 (35) |
@@ -1029,10 +1030,12 @@ une pull request n'ajoute donc que le dossier de son entrée.
 </details>
 
 <details>
-<summary><b>nutriment</b> (3)</summary>
+<summary><b>nutriment</b> (5)</summary>
 
 | Symbole | Paramètre | Unité | Plage récifale |
 |---|---|---|---|
+| NH3 | Ammoniac (libre) | ppm | 0-0.02 (0) |
+| NH4 | Ammonium | ppm | 0-0.1 (0) |
 | NO3 | Nitrate | ppm | 1-10 (5) |
 | NO2 | Nitrite | ppm | 0-0.05 (0) |
 | PO4 | Phosphate | ppm | 0.02-0.1 (0.05) |

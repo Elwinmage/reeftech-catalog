@@ -975,13 +975,14 @@ quindi una pull request aggiunge soltanto la cartella della propria voce.
 </details>
 
 <details>
-<summary><b>Parametri dell'acqua</b> (14, per categoria)</summary>
+<summary><b>Parametri dell'acqua</b> (17, per categoria)</summary>
 
 <details>
-<summary><b>fisico</b> (4)</summary>
+<summary><b>fisico</b> (5)</summary>
 
 | Simbolo | Parametro | Unità | Intervallo reef |
 |---|---|---|---|
+| O2 | Dissolved oxygen | mg/L | 6-9 (7) |
 | ORP | ORP | mV | 300-450 (380) |
 | pH | pH | pH | 7.8-8.4 (8.2) |
 | Sal | Salinity | ppt | 33-35 (35) |
@@ -1029,10 +1030,12 @@ quindi una pull request aggiunge soltanto la cartella della propria voce.
 </details>
 
 <details>
-<summary><b>nutriente</b> (3)</summary>
+<summary><b>nutriente</b> (5)</summary>
 
 | Simbolo | Parametro | Unità | Intervallo reef |
 |---|---|---|---|
+| NH3 | Ammonia (free) | ppm | 0-0.02 (0) |
+| NH4 | Ammonium | ppm | 0-0.1 (0) |
 | NO3 | Nitrate | ppm | 1-10 (5) |
 | NO2 | Nitrite | ppm | 0-0.05 (0) |
 | PO4 | Phosphate | ppm | 0.02-0.1 (0.05) |

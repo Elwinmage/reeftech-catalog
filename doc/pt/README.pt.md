@@ -975,13 +975,14 @@ pelo que um pull request só acrescenta a pasta da sua entrada.
 </details>
 
 <details>
-<summary><b>Parâmetros da água</b> (14, por categoria)</summary>
+<summary><b>Parâmetros da água</b> (17, por categoria)</summary>
 
 <details>
-<summary><b>físico</b> (4)</summary>
+<summary><b>físico</b> (5)</summary>
 
 | Símbolo | Parâmetro | Unidade | Intervalo de recife |
 |---|---|---|---|
+| O2 | Dissolved oxygen | mg/L | 6-9 (7) |
 | ORP | ORP | mV | 300-450 (380) |
 | pH | pH | pH | 7.8-8.4 (8.2) |
 | Sal | Salinity | ppt | 33-35 (35) |
@@ -1029,10 +1030,12 @@ pelo que um pull request só acrescenta a pasta da sua entrada.
 </details>
 
 <details>
-<summary><b>nutriente</b> (3)</summary>
+<summary><b>nutriente</b> (5)</summary>
 
 | Símbolo | Parâmetro | Unidade | Intervalo de recife |
 |---|---|---|---|
+| NH3 | Ammonia (free) | ppm | 0-0.02 (0) |
+| NH4 | Ammonium | ppm | 0-0.1 (0) |
 | NO3 | Nitrate | ppm | 1-10 (5) |
 | NO2 | Nitrite | ppm | 0-0.05 (0) |
 | PO4 | Phosphate | ppm | 0.02-0.1 (0.05) |

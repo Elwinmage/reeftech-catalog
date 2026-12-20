@@ -975,13 +975,14 @@ więc pull request dodaje tylko folder swojego wpisu.
 </details>
 
 <details>
-<summary><b>Parametry wody</b> (14, według kategorii)</summary>
+<summary><b>Parametry wody</b> (17, według kategorii)</summary>
 
 <details>
-<summary><b>fizyczny</b> (4)</summary>
+<summary><b>fizyczny</b> (5)</summary>
 
 | Symbol | Parametr | Jednostka | Zakres rafowy |
 |---|---|---|---|
+| O2 | Dissolved oxygen | mg/L | 6-9 (7) |
 | ORP | ORP | mV | 300-450 (380) |
 | pH | pH | pH | 7.8-8.4 (8.2) |
 | Sal | Salinity | ppt | 33-35 (35) |
@@ -1029,10 +1030,12 @@ więc pull request dodaje tylko folder swojego wpisu.
 </details>
 
 <details>
-<summary><b>składnik odżywczy</b> (3)</summary>
+<summary><b>składnik odżywczy</b> (5)</summary>
 
 | Symbol | Parametr | Jednostka | Zakres rafowy |
 |---|---|---|---|
+| NH3 | Ammonia (free) | ppm | 0-0.02 (0) |
+| NH4 | Ammonium | ppm | 0-0.1 (0) |
 | NO3 | Nitrate | ppm | 1-10 (5) |
 | NO2 | Nitrite | ppm | 0-0.05 (0) |
 | PO4 | Phosphate | ppm | 0.02-0.1 (0.05) |
