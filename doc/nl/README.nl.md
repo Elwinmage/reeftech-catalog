@@ -438,10 +438,10 @@ zodat een pull request alleen de map van zijn item toevoegt.
 </details>
 
 <details>
-<summary><b>Supplementen</b> (95, 12 merken, per soort en merk)</summary>
+<summary><b>Supplementen</b> (120, 13 merken, per soort en merk)</summary>
 
 <details>
-<summary><b>KH</b> (15)</summary>
+<summary><b>KH</b> (16)</summary>
 
 <details>
 <summary>Aqua Forest (3)</summary>
@@ -496,6 +496,15 @@ zodat een pull request alleen de map van zijn item toevoegt.
 |  | Supplement | 1 mL in 100 L |
 |---|---|---|
 |  | Balling light KH |  |
+
+</details>
+
+<details>
+<summary>LCA (1)</summary>
+
+|  | Supplement | 1 mL in 100 L |
+|---|---|---|
+| <img src="../../supplements/items/lca-kh-booster/thumb.webp" width="48" alt=""> | KH Booster |  |
 
 </details>
 
@@ -724,7 +733,7 @@ zodat een pull request alleen de map van zijn item toevoegt.
 </details>
 
 <details>
-<summary><b>sporenelementen</b> (27)</summary>
+<summary><b>sporenelementen</b> (32)</summary>
 
 <details>
 <summary>Brightwell (5)</summary>
@@ -768,6 +777,19 @@ zodat een pull request alleen de map van zijn item toevoegt.
 |  | Blue trace elements |  |
 |  | Green trace elements |  |
 |  | Red trace elements |  |
+
+</details>
+
+<details>
+<summary>LCA (5)</summary>
+
+|  | Supplement | 1 mL in 100 L |
+|---|---|---|
+| <img src="../../supplements/items/lca-iron-dtpa/thumb.webp" width="48" alt=""> | Iron DTPA |  |
+| <img src="../../supplements/items/lca-micro-mix-premium/thumb.webp" width="48" alt=""> | Micro Mix Premium |  |
+| <img src="../../supplements/items/lca-micro-mix-shrimp-safe/thumb.webp" width="48" alt=""> | Micro Mix Shrimp Safe |  |
+| <img src="../../supplements/items/lca-np-free/thumb.webp" width="48" alt=""> | NP Free |  |
+| <img src="../../supplements/items/lca-potassium/thumb.webp" width="48" alt=""> | Potassium | +1.25 ppm K |
 
 </details>
 
@@ -820,7 +842,7 @@ zodat een pull request alleen de map van zijn item toevoegt.
 </details>
 
 <details>
-<summary><b>nutriënten</b> (5)</summary>
+<summary><b>nutriënten</b> (13)</summary>
 
 <details>
 <summary>ESV (1)</summary>
@@ -828,6 +850,22 @@ zodat een pull request alleen de map van zijn item toevoegt.
 |  | Supplement | 1 mL in 100 L |
 |---|---|---|
 |  | Transition elements plus |  |
+
+</details>
+
+<details>
+<summary>LCA (8)</summary>
+
+|  | Supplement | 1 mL in 100 L |
+|---|---|---|
+| <img src="../../supplements/items/lca-all-in-one-premium/thumb.webp" width="48" alt=""> | All-in-One Premium |  |
+| <img src="../../supplements/items/lca-all-in-one-premium-plus/thumb.webp" width="48" alt=""> | All-in-One Premium+ |  |
+| <img src="../../supplements/items/lca-all-in-one-shrimp-safe/thumb.webp" width="48" alt=""> | All-in-One Shrimp Safe |  |
+| <img src="../../supplements/items/lca-low-tech-complete/thumb.webp" width="48" alt=""> | Low Tech Complete |  |
+| <img src="../../supplements/items/lca-macro-mix-npk/thumb.webp" width="48" alt=""> | Macro Mix NPK |  |
+| <img src="../../supplements/items/lca-nitrogen/thumb.webp" width="48" alt=""> | Nitrogen |  |
+| <img src="../../supplements/items/lca-phosphorus/thumb.webp" width="48" alt=""> | Phosphorus |  |
+| <img src="../../supplements/items/lca-pps-pro/thumb.webp" width="48" alt=""> | PPS Pro |  |
 
 </details>
 
@@ -934,7 +972,26 @@ zodat een pull request alleen de map van zijn item toevoegt.
 </details>
 
 <details>
-<summary><b>overige</b> (10)</summary>
+<summary><b>overige</b> (21)</summary>
+
+<details>
+<summary>LCA (11)</summary>
+
+|  | Supplement | 1 mL in 100 L |
+|---|---|---|
+| <img src="../../supplements/items/lca-advanced-red/thumb.webp" width="48" alt=""> | Advanced Red |  |
+| <img src="../../supplements/items/lca-biostim/thumb.webp" width="48" alt=""> | Biostim |  |
+| <img src="../../supplements/items/lca-carbon-plus/thumb.webp" width="48" alt=""> | Carbon Plus |  |
+| <img src="../../supplements/items/lca-gh-booster-planted/thumb.webp" width="48" alt=""> | GH Booster Planted |  |
+| <img src="../../supplements/items/lca-pest-protect/thumb.webp" width="48" alt=""> | Pest Protect |  |
+| <img src="../../supplements/items/lca-purify/thumb.webp" width="48" alt=""> | Purify |  |
+| <img src="../../supplements/items/lca-purify-protect/thumb.webp" width="48" alt=""> | Purify + Protect |  |
+| <img src="../../supplements/items/lca-purify-plus/thumb.webp" width="48" alt=""> | Purify Plus |  |
+| <img src="../../supplements/items/lca-shrimp-mineral-premium/thumb.webp" width="48" alt=""> | Shrimp Mineral Premium |  |
+| <img src="../../supplements/items/lca-shrimp-vitality/thumb.webp" width="48" alt=""> | Shrimp Vitality |  |
+| <img src="../../supplements/items/lca-tannin-plus/thumb.webp" width="48" alt=""> | Tannin Plus |  |
+
+</details>
 
 <details>
 <summary>Red Sea (4)</summary>
