@@ -1,0 +1,15 @@
+{
+  "uid": "5718a7af-c014-59f2-b718-ef34f0e8c87d",
+  "brand": "LCA",
+  "name": "Macro Mix NPK",
+  "fullname": "LCA - Macro Mix NPK",
+  "display_name": "Macro Mix",
+  "short_name": "NPK",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "nutrient",
+  "verified": false
+}

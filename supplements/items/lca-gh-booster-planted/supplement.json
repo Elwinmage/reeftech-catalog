@@ -1,0 +1,15 @@
+{
+  "uid": "b7434921-2d37-50be-853c-d79a6336e6a7",
+  "brand": "LCA",
+  "name": "GH Booster Planted",
+  "fullname": "LCA - GH Booster Planted",
+  "display_name": "GH Booster",
+  "short_name": "GH",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "other",
+  "verified": false
+}

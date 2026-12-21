@@ -1,0 +1,16 @@
+{
+  "uid": "fa9eb6cc-2aed-553e-b1e1-481cd985b305",
+  "brand": "LCA",
+  "name": "Low Tech Complete",
+  "fullname": "LCA - Low Tech Complete",
+  "display_name": "Low Tech Complete",
+  "short_name": "LTC",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500,
+    1000
+  ],
+  "kind": "nutrient",
+  "verified": false
+}

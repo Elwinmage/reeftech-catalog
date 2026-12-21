@@ -1,0 +1,16 @@
+{
+  "uid": "bd9bab9a-3a3f-5c1c-82e0-3b732ab3cc2b",
+  "brand": "LCA",
+  "name": "NP Free",
+  "fullname": "LCA - NP Free",
+  "display_name": "NP Free",
+  "short_name": "NP Free",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500,
+    1000
+  ],
+  "kind": "trace",
+  "verified": false
+}

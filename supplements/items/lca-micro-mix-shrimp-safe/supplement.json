@@ -1,0 +1,15 @@
+{
+  "uid": "b719114c-b9d7-5389-86b6-be54bd0832b1",
+  "brand": "LCA",
+  "name": "Micro Mix Shrimp Safe",
+  "fullname": "LCA - Micro Mix Shrimp Safe",
+  "display_name": "Micro Mix SS",
+  "short_name": "TE SS",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "trace",
+  "verified": false
+}

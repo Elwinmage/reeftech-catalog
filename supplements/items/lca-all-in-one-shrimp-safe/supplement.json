@@ -1,0 +1,16 @@
+{
+  "uid": "2d633de5-efff-5361-9f38-7cd152c7d3c7",
+  "brand": "LCA",
+  "name": "All-in-One Shrimp Safe",
+  "fullname": "LCA - All-in-One Shrimp Safe",
+  "display_name": "AIO Shrimp Safe",
+  "short_name": "AIO SS",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500,
+    1000
+  ],
+  "kind": "nutrient",
+  "verified": false
+}

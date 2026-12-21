@@ -1,0 +1,16 @@
+{
+  "uid": "b7b2ac74-8479-5f52-a547-affd54441ea4",
+  "brand": "LCA",
+  "name": "Advanced Red",
+  "fullname": "LCA - Advanced Red",
+  "display_name": "Advanced Red",
+  "short_name": "Red",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500,
+    1000
+  ],
+  "kind": "other",
+  "verified": false
+}

@@ -1,0 +1,16 @@
+{
+  "uid": "c629b053-2bbf-59b4-87ec-5ec5a083fe70",
+  "brand": "LCA",
+  "name": "PPS Pro",
+  "fullname": "LCA - PPS Pro",
+  "display_name": "PPS Pro",
+  "short_name": "PPS",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500,
+    1000
+  ],
+  "kind": "nutrient",
+  "verified": false
+}

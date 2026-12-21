@@ -3,6 +3,9 @@ referencing>=0.35
 pytest>=8
 pytest-cov>=6
 pytest-homeassistant-custom-component
+# habluetooth 10 dropped util.recover_adapter, still patched by the
+# pytest-homeassistant-custom-component plugin: drop once it follows
+habluetooth<10
 ruff==0.15.14
 pyright
 pre-commit

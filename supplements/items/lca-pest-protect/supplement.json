@@ -1,0 +1,15 @@
+{
+  "uid": "f08a4e62-bfd2-57b9-9c76-3737ccff5b8b",
+  "brand": "LCA",
+  "name": "Pest Protect",
+  "fullname": "LCA - Pest Protect",
+  "display_name": "Pest Protect",
+  "short_name": "Pest",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "other",
+  "verified": false
+}

@@ -1,0 +1,15 @@
+{
+  "uid": "c11ef686-0437-5ecc-83c3-03f0107a96d2",
+  "brand": "LCA",
+  "name": "Purify",
+  "fullname": "LCA - Purify",
+  "display_name": "Purify",
+  "short_name": "Pur",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "other",
+  "verified": false
+}

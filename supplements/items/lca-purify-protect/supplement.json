@@ -1,0 +1,15 @@
+{
+  "uid": "717bb9ff-b2b7-5a9e-9f35-ac3556c8202f",
+  "brand": "LCA",
+  "name": "Purify + Protect",
+  "fullname": "LCA - Purify + Protect",
+  "display_name": "Purify + Protect",
+  "short_name": "Pur+P",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "other",
+  "verified": false
+}

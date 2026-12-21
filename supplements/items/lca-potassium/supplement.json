@@ -1,0 +1,23 @@
+{
+  "uid": "7ade6269-39e7-52b2-96dc-f2df365367eb",
+  "brand": "LCA",
+  "name": "Potassium",
+  "fullname": "LCA - Potassium",
+  "display_name": "Potassium",
+  "short_name": "K",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "trace",
+  "effects": [
+    {
+      "parameter": "k",
+      "unit": "ppm",
+      "per_ml_per_100l": 1.25
+    }
+  ],
+  "verified": true,
+  "source": "LCA product page (https://www.liverpoolcreekaquariums.com.au/products/potassium): 6 mL per 100 L adds 7.5 ppm K, i.e. 1.25 ppm per 1 mL in 100 L"
+}

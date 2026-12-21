@@ -1,0 +1,16 @@
+{
+  "uid": "9221acd8-2984-560d-822d-a088232a2fea",
+  "brand": "LCA",
+  "name": "All-in-One Premium+",
+  "fullname": "LCA - All-in-One Premium+",
+  "display_name": "AIO Premium+",
+  "short_name": "AIO+",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500,
+    1000
+  ],
+  "kind": "nutrient",
+  "verified": false
+}

@@ -1,0 +1,15 @@
+{
+  "uid": "70601694-8b9a-5b13-a681-68faecf47b36",
+  "brand": "LCA",
+  "name": "Shrimp Vitality",
+  "fullname": "LCA - Shrimp Vitality",
+  "display_name": "Shrimp Vitality",
+  "short_name": "Vit",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "other",
+  "verified": false
+}

@@ -1,0 +1,15 @@
+{
+  "uid": "278e7bb7-eb12-5e65-9663-85855a3f88aa",
+  "brand": "LCA",
+  "name": "Iron DTPA",
+  "fullname": "LCA - Iron DTPA",
+  "display_name": "Iron",
+  "short_name": "Fe",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "trace",
+  "verified": false
+}

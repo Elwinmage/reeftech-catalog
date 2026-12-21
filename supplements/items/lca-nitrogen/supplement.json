@@ -1,0 +1,15 @@
+{
+  "uid": "1b215bac-bb57-529b-8767-ba9e8cc0da6b",
+  "brand": "LCA",
+  "name": "Nitrogen",
+  "fullname": "LCA - Nitrogen",
+  "display_name": "Nitrogen",
+  "short_name": "N",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "nutrient",
+  "verified": false
+}

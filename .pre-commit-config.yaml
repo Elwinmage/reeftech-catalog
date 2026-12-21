@@ -30,6 +30,9 @@ repos:
         additional_dependencies:
           - pyright
           - pytest-homeassistant-custom-component
+          # habluetooth 10 dropped util.recover_adapter, still patched by the
+          # pytest-homeassistant-custom-component plugin: drop once it follows
+          - habluetooth<10
           - jsonschema>=4.23
           - referencing>=0.35
         pass_filenames: false
@@ -41,6 +44,9 @@ repos:
         language: python
         additional_dependencies:
           - pytest-homeassistant-custom-component
+          # habluetooth 10 dropped util.recover_adapter, still patched by the
+          # pytest-homeassistant-custom-component plugin: drop once it follows
+          - habluetooth<10
           - pytest-cov>=6
           - jsonschema>=4.23
           - referencing>=0.35

@@ -1,0 +1,15 @@
+{
+  "uid": "ebd5602a-d51b-5b39-b4aa-f526b7345ba2",
+  "brand": "LCA",
+  "name": "Tannin Plus",
+  "fullname": "LCA - Tannin Plus",
+  "display_name": "Tannin Plus",
+  "short_name": "Tan",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "other",
+  "verified": false
+}

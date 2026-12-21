@@ -1,0 +1,15 @@
+{
+  "uid": "24992cc1-ed93-543e-b43c-8ada754d4733",
+  "brand": "LCA",
+  "name": "Shrimp Mineral Premium",
+  "fullname": "LCA - Shrimp Mineral Premium",
+  "display_name": "Shrimp Mineral",
+  "short_name": "GH+",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "other",
+  "verified": false
+}

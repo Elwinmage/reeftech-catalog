@@ -1,0 +1,15 @@
+{
+  "uid": "5c04e676-518e-5073-b04e-b584a7037b8c",
+  "brand": "LCA",
+  "name": "Biostim",
+  "fullname": "LCA - Biostim",
+  "display_name": "Biostim",
+  "short_name": "Bio",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "other",
+  "verified": false
+}

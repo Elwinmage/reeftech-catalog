@@ -1,0 +1,16 @@
+{
+  "uid": "bab57dcd-d92e-59cd-bb79-5b6b1f35d094",
+  "brand": "LCA",
+  "name": "Carbon Plus",
+  "fullname": "LCA - Carbon Plus",
+  "display_name": "Carbon Plus",
+  "short_name": "C+",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500,
+    1000
+  ],
+  "kind": "other",
+  "verified": false
+}

@@ -1,0 +1,15 @@
+{
+  "uid": "9dbf0777-82ca-50d5-9c7b-345ff591908f",
+  "brand": "LCA",
+  "name": "Phosphorus",
+  "fullname": "LCA - Phosphorus",
+  "display_name": "Phosphorus",
+  "short_name": "P",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "nutrient",
+  "verified": false
+}

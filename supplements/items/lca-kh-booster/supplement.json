@@ -1,0 +1,15 @@
+{
+  "uid": "4cefb7f5-5458-552b-94fd-9ef75449ea67",
+  "brand": "LCA",
+  "name": "KH Booster",
+  "fullname": "LCA - KH Booster",
+  "display_name": "KH Booster",
+  "short_name": "KH",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "kh",
+  "verified": false
+}

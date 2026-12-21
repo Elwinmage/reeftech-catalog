@@ -1,0 +1,15 @@
+{
+  "uid": "20baa08e-9e52-5645-830a-2e786444f894",
+  "brand": "LCA",
+  "name": "Micro Mix Premium",
+  "fullname": "LCA - Micro Mix Premium",
+  "display_name": "Micro Mix",
+  "short_name": "TE",
+  "made_by_redsea": false,
+  "sizes": [
+    250,
+    500
+  ],
+  "kind": "trace",
+  "verified": false
+}
