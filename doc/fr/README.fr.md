@@ -1032,7 +1032,7 @@ une pull request n'ajoute donc que le dossier de son entrée.
 </details>
 
 <details>
-<summary><b>Paramètres de l'eau</b> (17, par catégorie)</summary>
+<summary><b>Paramètres de l'eau</b> (20, par catégorie)</summary>
 
 <details>
 <summary><b>physique</b> (5)</summary>
@@ -1044,6 +1044,17 @@ une pull request n'ajoute donc que le dossier de son entrée.
 | ORP | Potentiel redox | mV | 300-450 (380) |
 | Sal | Salinité | ppt | 33-35 (35) |
 | T | Température | °C | 24-27 (25.5) |
+
+</details>
+
+<details>
+<summary><b>lumière</b> (3)</summary>
+
+| Symbole | Paramètre | Unité | Plage récifale |
+|---|---|---|---|
+| PAR | PAR | µmol/s·m² |  |
+| CCT | Température de couleur | K |  |
+| Lux | Éclairement | lx |  |
 
 </details>
 

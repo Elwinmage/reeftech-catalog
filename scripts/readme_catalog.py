@@ -91,6 +91,7 @@ TEXTS: dict[str, dict[str, str | tuple[str, ...]]] = {
         "kind.brine": "brine",
         "kind.other": "other",
         "category.physical": "physical",
+        "category.light": "light",
         "category.alkalinity": "alkalinity",
         "category.major": "major element",
         "category.minor": "minor element",
@@ -149,6 +150,7 @@ TEXTS: dict[str, dict[str, str | tuple[str, ...]]] = {
         "kind.brine": "saumure",
         "kind.other": "autre",
         "category.physical": "physique",
+        "category.light": "lumière",
         "category.alkalinity": "alcalinité",
         "category.major": "élément majeur",
         "category.minor": "élément mineur",
@@ -207,6 +209,7 @@ TEXTS: dict[str, dict[str, str | tuple[str, ...]]] = {
         "kind.brine": "salmuera",
         "kind.other": "otro",
         "category.physical": "físico",
+        "category.light": "luz",
         "category.alkalinity": "alcalinidad",
         "category.major": "elemento mayor",
         "category.minor": "elemento menor",
@@ -265,6 +268,7 @@ TEXTS: dict[str, dict[str, str | tuple[str, ...]]] = {
         "kind.brine": "Sole",
         "kind.other": "Sonstiges",
         "category.physical": "physikalisch",
+        "category.light": "Licht",
         "category.alkalinity": "Alkalinität",
         "category.major": "Hauptelement",
         "category.minor": "Nebenelement",
@@ -323,6 +327,7 @@ TEXTS: dict[str, dict[str, str | tuple[str, ...]]] = {
         "kind.brine": "solanka",
         "kind.other": "inne",
         "category.physical": "fizyczny",
+        "category.light": "światło",
         "category.alkalinity": "zasadowość",
         "category.major": "pierwiastek główny",
         "category.minor": "pierwiastek poboczny",
@@ -381,6 +386,7 @@ TEXTS: dict[str, dict[str, str | tuple[str, ...]]] = {
         "kind.brine": "salmoura",
         "kind.other": "outro",
         "category.physical": "físico",
+        "category.light": "luz",
         "category.alkalinity": "alcalinidade",
         "category.major": "elemento maior",
         "category.minor": "elemento menor",
@@ -439,6 +445,7 @@ TEXTS: dict[str, dict[str, str | tuple[str, ...]]] = {
         "kind.brine": "salamoia",
         "kind.other": "altro",
         "category.physical": "fisico",
+        "category.light": "luce",
         "category.alkalinity": "alcalinità",
         "category.major": "elemento maggiore",
         "category.minor": "elemento minore",
@@ -497,6 +504,7 @@ TEXTS: dict[str, dict[str, str | tuple[str, ...]]] = {
         "kind.brine": "pekel",
         "kind.other": "overige",
         "category.physical": "fysisch",
+        "category.light": "licht",
         "category.alkalinity": "alkaliniteit",
         "category.major": "hoofdelement",
         "category.minor": "nevenelement",
@@ -788,10 +796,21 @@ UNITS = {
     "ph": "pH",
     "sg": "SG",
     "ppt": "ppt",
+    "umol_m2_s": "µmol/s·m²",
+    "lux": "lx",
+    "kelvin": "K",
 }
 
 # Order parameters are listed in, grouped by category.
-PARAMETER_ORDER = ("physical", "alkalinity", "major", "minor", "trace", "nutrient")
+PARAMETER_ORDER = (
+    "physical",
+    "light",
+    "alkalinity",
+    "major",
+    "minor",
+    "trace",
+    "nutrient",
+)
 
 
 def _band(data: dict, lang: str = "en") -> str:

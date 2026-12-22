@@ -1032,7 +1032,7 @@ quindi una pull request aggiunge soltanto la cartella della propria voce.
 </details>
 
 <details>
-<summary><b>Parametri dell'acqua</b> (17, per categoria)</summary>
+<summary><b>Parametri dell'acqua</b> (20, per categoria)</summary>
 
 <details>
 <summary><b>fisico</b> (5)</summary>
@@ -1044,6 +1044,17 @@ quindi una pull request aggiunge soltanto la cartella della propria voce.
 | pH | pH | pH | 7.8-8.4 (8.2) |
 | Sal | Salinity | ppt | 33-35 (35) |
 | T | Temperature | °C | 24-27 (25.5) |
+
+</details>
+
+<details>
+<summary><b>luce</b> (3)</summary>
+
+| Simbolo | Parametro | Unità | Intervallo reef |
+|---|---|---|---|
+| CCT | Colour temperature | K |  |
+| Lux | Illuminance | lx |  |
+| PAR | PAR | µmol/s·m² |  |
 
 </details>
 

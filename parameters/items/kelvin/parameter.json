@@ -1,0 +1,12 @@
+{
+  "name": {
+    "en": "Colour temperature",
+    "fr": "Température de couleur"
+  },
+  "symbol": "CCT",
+  "category": "light",
+  "unit": "kelvin",
+  "decimals": 0,
+  "icon": "mdi:palette",
+  "sources": ["sensor"]
+}

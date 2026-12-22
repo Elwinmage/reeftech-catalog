@@ -1032,7 +1032,7 @@ więc pull request dodaje tylko folder swojego wpisu.
 </details>
 
 <details>
-<summary><b>Parametry wody</b> (17, według kategorii)</summary>
+<summary><b>Parametry wody</b> (20, według kategorii)</summary>
 
 <details>
 <summary><b>fizyczny</b> (5)</summary>
@@ -1044,6 +1044,17 @@ więc pull request dodaje tylko folder swojego wpisu.
 | pH | pH | pH | 7.8-8.4 (8.2) |
 | Sal | Salinity | ppt | 33-35 (35) |
 | T | Temperature | °C | 24-27 (25.5) |
+
+</details>
+
+<details>
+<summary><b>światło</b> (3)</summary>
+
+| Symbol | Parametr | Jednostka | Zakres rafowy |
+|---|---|---|---|
+| CCT | Colour temperature | K |  |
+| Lux | Illuminance | lx |  |
+| PAR | PAR | µmol/s·m² |  |
 
 </details>
 

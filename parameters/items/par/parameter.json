@@ -1,0 +1,12 @@
+{
+  "name": {
+    "en": "PAR",
+    "fr": "PAR"
+  },
+  "symbol": "PAR",
+  "category": "light",
+  "unit": "umol_m2_s",
+  "decimals": 0,
+  "icon": "mdi:white-balance-sunny",
+  "sources": ["sensor"]
+}

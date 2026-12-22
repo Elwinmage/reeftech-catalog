@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/Elwinmage/reeftech-catalog/schema/parameter.schema.json",
   "title": "Water parameter (parameters/items/<id>/parameter.json)",
-  "description": "A water chemistry or physical parameter the ecosystem can track, from a sensor or from a manual test. The folder name is the id and, for a dosed parameter, matches the supplement effects parameter so the two catalogs line up.",
+  "description": "A water chemistry, physical or light parameter the ecosystem can track, from a sensor or from a manual test. The folder name is the id and, for a dosed parameter, matches the supplement effects parameter so the two catalogs line up.",
   "type": "object",
   "required": ["name", "symbol", "category", "unit"],
   "additionalProperties": false,
@@ -19,7 +19,15 @@
     },
     "category": {
       "description": "Grouping used to lay the parameters out on the card.",
-      "enum": ["physical", "alkalinity", "major", "minor", "trace", "nutrient"]
+      "enum": [
+        "physical",
+        "light",
+        "alkalinity",
+        "major",
+        "minor",
+        "trace",
+        "nutrient"
+      ]
     },
     "unit": {
       "description": "Display unit of the parameter.",
@@ -33,7 +41,10 @@
         "mv",
         "ph",
         "sg",
-        "ppt"
+        "ppt",
+        "umol_m2_s",
+        "lux",
+        "kelvin"
       ]
     },
     "decimals": {

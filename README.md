@@ -68,7 +68,9 @@ A parameter has a display `unit`, a reference `range` (`min`, `low`, `optimal`,
 unit: `tolerance` (gap to the target under which nothing is corrected),
 `max_rate` (largest correction per day) and `step`. The default target is
 `range.optimal`; a parameter without `regulation` is not offered for
-regulation. Trace elements are in ppb (iodine, iron).
+regulation. Trace elements are in ppb (iodine, iron). The light parameters
+(PAR, lux, colour temperature) have no `range`: what is right depends on the
+corals and on the hour.
 
 ## Water tests
 
@@ -1032,7 +1034,7 @@ so a pull request only adds the folder of its entry.
 </details>
 
 <details>
-<summary><b>Water parameters</b> (17, by category)</summary>
+<summary><b>Water parameters</b> (20, by category)</summary>
 
 <details>
 <summary><b>physical</b> (5)</summary>
@@ -1044,6 +1046,17 @@ so a pull request only adds the folder of its entry.
 | pH | pH | pH | 7.8-8.4 (8.2) |
 | Sal | Salinity | ppt | 33-35 (35) |
 | T | Temperature | °C | 24-27 (25.5) |
+
+</details>
+
+<details>
+<summary><b>light</b> (3)</summary>
+
+| Symbol | Parameter | Unit | Reef range |
+|---|---|---|---|
+| CCT | Colour temperature | K |  |
+| Lux | Illuminance | lx |  |
+| PAR | PAR | µmol/s·m² |  |
 
 </details>
 

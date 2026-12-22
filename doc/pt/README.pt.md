@@ -1032,7 +1032,7 @@ pelo que um pull request só acrescenta a pasta da sua entrada.
 </details>
 
 <details>
-<summary><b>Parâmetros da água</b> (17, por categoria)</summary>
+<summary><b>Parâmetros da água</b> (20, por categoria)</summary>
 
 <details>
 <summary><b>físico</b> (5)</summary>
@@ -1044,6 +1044,17 @@ pelo que um pull request só acrescenta a pasta da sua entrada.
 | pH | pH | pH | 7.8-8.4 (8.2) |
 | Sal | Salinity | ppt | 33-35 (35) |
 | T | Temperature | °C | 24-27 (25.5) |
+
+</details>
+
+<details>
+<summary><b>luz</b> (3)</summary>
+
+| Símbolo | Parâmetro | Unidade | Intervalo de recife |
+|---|---|---|---|
+| CCT | Colour temperature | K |  |
+| Lux | Illuminance | lx |  |
+| PAR | PAR | µmol/s·m² |  |
 
 </details>
 

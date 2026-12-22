@@ -1032,7 +1032,7 @@ ein Pull Request fügt also nur den Ordner seines Eintrags hinzu.
 </details>
 
 <details>
-<summary><b>Wasserparameter</b> (17, nach Kategorie)</summary>
+<summary><b>Wasserparameter</b> (20, nach Kategorie)</summary>
 
 <details>
 <summary><b>physikalisch</b> (5)</summary>
@@ -1044,6 +1044,17 @@ ein Pull Request fügt also nur den Ordner seines Eintrags hinzu.
 | pH | pH | pH | 7.8-8.4 (8.2) |
 | Sal | Salinity | ppt | 33-35 (35) |
 | T | Temperature | °C | 24-27 (25.5) |
+
+</details>
+
+<details>
+<summary><b>Licht</b> (3)</summary>
+
+| Symbol | Parameter | Einheit | Riffbereich |
+|---|---|---|---|
+| CCT | Colour temperature | K |  |
+| Lux | Illuminance | lx |  |
+| PAR | PAR | µmol/s·m² |  |
 
 </details>
 

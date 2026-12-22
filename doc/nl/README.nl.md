@@ -1032,7 +1032,7 @@ zodat een pull request alleen de map van zijn item toevoegt.
 </details>
 
 <details>
-<summary><b>Waterparameters</b> (17, per categorie)</summary>
+<summary><b>Waterparameters</b> (20, per categorie)</summary>
 
 <details>
 <summary><b>fysisch</b> (5)</summary>
@@ -1044,6 +1044,17 @@ zodat een pull request alleen de map van zijn item toevoegt.
 | pH | pH | pH | 7.8-8.4 (8.2) |
 | Sal | Salinity | ppt | 33-35 (35) |
 | T | Temperature | °C | 24-27 (25.5) |
+
+</details>
+
+<details>
+<summary><b>licht</b> (3)</summary>
+
+| Symbool | Parameter | Eenheid | Rifbereik |
+|---|---|---|---|
+| CCT | Colour temperature | K |  |
+| Lux | Illuminance | lx |  |
+| PAR | PAR | µmol/s·m² |  |
 
 </details>
 

@@ -1,0 +1,13 @@
+{
+  "name": {
+    "en": "Illuminance",
+    "fr": "Éclairement"
+  },
+  "symbol": "Lux",
+  "category": "light",
+  "unit": "lux",
+  "decimals": 0,
+  "icon": "mdi:brightness-5",
+  "device_class": "illuminance",
+  "sources": ["sensor"]
+}
